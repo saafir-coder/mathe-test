@@ -1,0 +1,3232 @@
+{
+  "title": "Dein Weg zu 50 Punkten",
+  "hinweis": "Erstellt von Abdillahi. Nur zum Üben, nicht vom Lehrer geprüft.",
+  "steps": [
+    {
+      "nr": 1,
+      "group": "pfad",
+      "title": "Was ist ein Bruch, ein Term, eine Gleichung?",
+      "task_ref": "A1",
+      "points": 6,
+      "why": "6 Punkte. Du lernst nur 3 Sätze und 1 Regel.",
+      "explain": [
+        "Bruch: ein Teil von einem Ganzen. Beispiel: 3/4.",
+        "Der Nenner sagt: so viele gleiche Teile. Der Zähler sagt: so viele Teile nimmst du.",
+        "Term: eine Rechnung ohne =. Beispiel: 3x − 1.",
+        "Gleichung: zwei Terme mit = dazwischen. Beispiel: 2x + 3 = 11.",
+        "Regel: Siehst du =, < oder >? Dann ist es kein Term.",
+        "Eine Zahl allein ist auch ein Term, zum Beispiel 0.",
+        "Ergibt es keinen Sinn, wie (5+) · x? Dann ist es kein Term."
+      ],
+      "visual": {
+        "name": "bruchstreifen",
+        "config": {
+          "mode": "zeigen",
+          "fraction": "3/4"
+        }
+      },
+      "example": {
+        "id": "P1-B",
+        "type": "text",
+        "choices": [
+          "ja",
+          "nein"
+        ],
+        "prompt": "Ist das ein Term? 2(x + 3) = x",
+        "steps": [
+          "Suche: Gibt es =, < oder >?",
+          "Ja, da steht ein =.",
+          "Also: nein, kein Term. Das ist eine Gleichung."
+        ],
+        "answer": "nein",
+        "check": {
+          "kind": "manual",
+          "note": "ja/nein"
+        }
+      },
+      "mistake": "Eine Gleichung für einen Term halten. Mit = ist es immer eine Gleichung.",
+      "practice": [
+        {
+          "id": "P1-1",
+          "type": "text",
+          "points": 1,
+          "choices": [
+            "Eine Rechnung mit =.",
+            "Ein Teil von einem Ganzen, zum Beispiel 3/4.",
+            "Eine Zahl mit Komma."
+          ],
+          "prompt": "Was ist ein Bruch? Wähle den richtigen Satz.",
+          "answer": "Ein Teil von einem Ganzen, zum Beispiel 3/4.",
+          "steps": [
+            "3/4: Das Ganze hat 4 gleiche Teile.",
+            "Du nimmst 3 Teile."
+          ],
+          "hint": "Denk an eine Pizza in gleichen Stücken.",
+          "mistake": "Nur ein Beispiel schreiben. Schreib einen Satz und dann ein Beispiel.",
+          "check": {
+            "kind": "manual",
+            "note": "Auswahl, Definition"
+          }
+        },
+        {
+          "id": "P1-2",
+          "type": "text",
+          "points": 1,
+          "choices": [
+            "Eine Rechnung ohne =, zum Beispiel 3x − 1.",
+            "Zwei Zahlen mit < dazwischen.",
+            "Eine Zahl unter einem Bruchstrich."
+          ],
+          "prompt": "Was ist ein Term? Wähle den richtigen Satz.",
+          "answer": "Eine Rechnung ohne =, zum Beispiel 3x − 1.",
+          "steps": [
+            "Ein Term hat Zahlen, Variablen wie x, Rechenzeichen und Klammern.",
+            "Ein Term hat kein =, kein < und kein >."
+          ],
+          "hint": "Term: Rechnung ohne Gleichheitszeichen.",
+          "mistake": "Denken: Mit x ist es immer eine Gleichung. Nein, 3x − 1 ist ein Term.",
+          "check": {
+            "kind": "manual",
+            "note": "Auswahl, Definition"
+          }
+        },
+        {
+          "id": "P1-3",
+          "type": "text",
+          "points": 1,
+          "choices": [
+            "Eine Rechnung mit x.",
+            "Ein Teil von einem Ganzen.",
+            "Zwei Terme, verbunden mit =."
+          ],
+          "prompt": "Was ist eine Gleichung? Wähle den richtigen Satz.",
+          "answer": "Zwei Terme, verbunden mit =.",
+          "steps": [
+            "Term = Term",
+            "Beispiel: 2x + 3 = 11"
+          ],
+          "hint": "So steht es auf der Folie vom Lehrer.",
+          "mistake": "Nur „etwas mit x“ schreiben. Wichtig ist das = zwischen zwei Termen.",
+          "check": {
+            "kind": "manual",
+            "note": "Auswahl, Definition wie Lehrer-Folie img-020"
+          }
+        },
+        {
+          "id": "P1-4",
+          "type": "text",
+          "points": 0.5,
+          "choices": [
+            "ja",
+            "nein"
+          ],
+          "prompt": "Ist das ein Term? 15",
+          "answer": "ja",
+          "steps": [
+            "Ja. Eine Zahl allein ist auch ein Term."
+          ],
+          "hint": "Gibt es =, < oder >?",
+          "mistake": "Denken: Ohne Rechenzeichen ist es kein Term. Doch, 15 ist ein Term.",
+          "check": {
+            "kind": "manual",
+            "note": "ja/nein"
+          }
+        },
+        {
+          "id": "P1-5",
+          "type": "text",
+          "points": 0.5,
+          "choices": [
+            "ja",
+            "nein"
+          ],
+          "prompt": "Ist das ein Term? 6x − 2 < 10",
+          "answer": "nein",
+          "steps": [
+            "Nein. Da steht ein <.",
+            "Das ist ein Vergleich, kein Term."
+          ],
+          "hint": "Gibt es =, < oder >?",
+          "mistake": "Nur auf den linken Teil schauen. 6x − 2 allein wäre ein Term, mit < nicht.",
+          "check": {
+            "kind": "manual",
+            "note": "ja/nein"
+          }
+        }
+      ],
+      "words": [
+        "Bruch",
+        "Zähler",
+        "Nenner",
+        "Term",
+        "Variable",
+        "Gleichung"
+      ]
+    },
+    {
+      "nr": 2,
+      "group": "pfad",
+      "title": "Zahlen in einen Term einsetzen",
+      "task_ref": "A4",
+      "points": 2,
+      "why": "2 Punkte. Du setzt nur Zahlen für x ein.",
+      "explain": [
+        "x ist ein Platzhalter für eine Zahl.",
+        "4x heißt 4 · x.",
+        "Einsetzen: Schreib die Zahl an die Stelle von x.",
+        "Ist die Zahl negativ? Dann schreib sie in Klammern: 4 · (−2).",
+        "Punkt vor Strich: erst mal, dann minus.",
+        "Schreib die Rechnung auf. Sonst gibt es 0 Punkte."
+      ],
+      "visual": {
+        "name": "zahlenstrahl",
+        "config": {
+          "min": "-12",
+          "max": "2",
+          "step": "1",
+          "points": [
+            "-3",
+            "1",
+            "-1",
+            "-11"
+          ],
+          "labels": [
+            "x = 0",
+            "x = 1",
+            "x = 1/2",
+            "x = −2"
+          ],
+          "caption": "Die Werte von 4x − 3 auf dem Zahlenstrahl"
+        }
+      },
+      "example": {
+        "id": "P2-B",
+        "type": "eval",
+        "prompt": "Berechne den Wert des Terms 4x − 3 für x = −2. Schreibe die Rechnung auf.",
+        "steps": [
+          "4 · (−2) − 3 = −8 − 3 = −11"
+        ],
+        "answer": "−11",
+        "accept": [
+          "-11"
+        ],
+        "check": {
+          "kind": "value",
+          "expr": "4*(-2)-3",
+          "result": "-11"
+        }
+      },
+      "mistake": "Bei negativen Zahlen die Klammer vergessen. Dann wird aus 4 · (−2) schnell 4 − 2.",
+      "practice": [
+        {
+          "id": "P2-1",
+          "type": "eval",
+          "points": 0.5,
+          "prompt": "Berechne den Wert des Terms 3x − 2 für x = 0. Schreibe die Rechnung auf.",
+          "answer": "−2",
+          "accept": [
+            "-2"
+          ],
+          "steps": [
+            "3 · 0 − 2 = 0 − 2 = −2"
+          ],
+          "hint": "Mal 0 gibt immer 0.",
+          "mistake": "3 · 0 = 3 rechnen. Richtig: 3 · 0 = 0.",
+          "check": {
+            "kind": "value",
+            "expr": "3*0-2",
+            "result": "-2"
+          }
+        },
+        {
+          "id": "P2-2",
+          "type": "eval",
+          "points": 0.5,
+          "prompt": "Berechne den Wert des Terms 3x − 2 für x = 4. Schreibe die Rechnung auf.",
+          "answer": "10",
+          "accept": [
+            "10"
+          ],
+          "steps": [
+            "3 · 4 − 2 = 12 − 2 = 10"
+          ],
+          "hint": "3x heißt 3 · x.",
+          "mistake": "34 − 2 rechnen. 3x heißt 3 · x, nicht 34.",
+          "check": {
+            "kind": "value",
+            "expr": "3*4-2",
+            "result": "10"
+          }
+        },
+        {
+          "id": "P2-3",
+          "type": "eval",
+          "points": 0.5,
+          "prompt": "Berechne den Wert des Terms 3x − 2 für x = 1/3. Schreibe die Rechnung auf.",
+          "answer": "−1",
+          "accept": [
+            "-1"
+          ],
+          "steps": [
+            "3 · 1/3 − 2 = 1 − 2 = −1"
+          ],
+          "hint": "3 · 1/3 = 3/3 = 1.",
+          "mistake": "1 − 2 = 1 rechnen. Richtig ist −1.",
+          "check": {
+            "kind": "value",
+            "expr": "3*(1/3)-2",
+            "result": "-1"
+          }
+        },
+        {
+          "id": "P2-4",
+          "type": "eval",
+          "points": 0.5,
+          "prompt": "Berechne den Wert des Terms 3x − 2 für x = −3. Schreibe die Rechnung auf.",
+          "answer": "−11",
+          "accept": [
+            "-11"
+          ],
+          "steps": [
+            "3 · (−3) − 2 = −9 − 2 = −11"
+          ],
+          "hint": "Schreib −3 in Klammern. Minus mal plus gibt minus.",
+          "mistake": "−9 − 2 = −7 rechnen. Du gehst weiter nach links: −11.",
+          "check": {
+            "kind": "value",
+            "expr": "3*(-3)-2",
+            "result": "-11"
+          }
+        },
+        {
+          "id": "P2-5",
+          "type": "eval",
+          "points": 0.5,
+          "prompt": "Berechne den Wert des Terms 6x − 1 für x = −1/2. Schreibe die Rechnung auf.",
+          "answer": "−4",
+          "accept": [
+            "-4"
+          ],
+          "steps": [
+            "6 · (−1/2) − 1 = −3 − 1 = −4"
+          ],
+          "hint": "6 · 1/2 ist die Hälfte von 6.",
+          "mistake": "Das Minus vor 1/2 vergessen. Dann kommt 2 heraus, nicht −4.",
+          "check": {
+            "kind": "value",
+            "expr": "6*(-1/2)-1",
+            "result": "-4"
+          }
+        }
+      ],
+      "words": [
+        "Term",
+        "Variable",
+        "einsetzen",
+        "Punkt vor Strich",
+        "Klammer",
+        "Vorzeichen"
+      ]
+    },
+    {
+      "nr": 3,
+      "group": "pfad",
+      "title": "Brüche darstellen und „von“",
+      "task_ref": "A2",
+      "points": 7,
+      "why": "7 Punkte. Viele kleine Aufgaben. Jede bringt 1 Punkt.",
+      "explain": [
+        "„von“ heißt „mal“: 3/8 von 64 € = 3/8 · 64 €.",
+        "Im Bild: 64 € in 8 gleiche Teile. Ein Teil ist 8 €. 3 Teile sind 24 €.",
+        "Also: erst durch den Nenner teilen, dann mal den Zähler.",
+        "1 h = 60 min. 1 Tag = 24 h.",
+        "Gemischte Zahl zu Bruch: Ganze · Nenner + Zähler. 3 5/6 = 23/6.",
+        "Bruch zu gemischter Zahl: teilen mit Rest. 47 : 8 = 5 Rest 7. Also 5 7/8.",
+        "Anteil grau: graue Kästchen durch alle Kästchen. Dann kürzen."
+      ],
+      "visual": {
+        "name": "bruchstreifen",
+        "config": {
+          "mode": "von",
+          "fraction": "3/8",
+          "total": "64",
+          "unit": "€"
+        }
+      },
+      "example": {
+        "id": "P3-B",
+        "type": "calc",
+        "prompt": "Berechne 3/8 von 64 €.",
+        "steps": [
+          "3/8 von 64 € = 3/8 · 64 €",
+          "3/8 · 64 = 192/8 = 24",
+          "Ergebnis: 24 €"
+        ],
+        "answer": "24 €",
+        "accept": [
+          "24",
+          "24 €"
+        ],
+        "check": {
+          "kind": "value",
+          "expr": "3/8*64",
+          "result": "24"
+        }
+      },
+      "mistake": "Das · Zähler vergessen. 64 : 8 = 8 ist nur 1/8 von 64 €.",
+      "practice": [
+        {
+          "id": "P3-1",
+          "type": "calc",
+          "points": 1,
+          "raster": {
+            "rows": 4,
+            "cols": 6,
+            "grey": 9,
+            "shape": "1 volle Reihe oben + 3 Kästchen links darunter"
+          },
+          "prompt": "Ein Rechteck hat 4 Reihen mit je 6 Kästchen. Grau sind 1 ganze Reihe und 3 Kästchen. Welcher Anteil ist grau? Gib ihn gekürzt an.",
+          "answer": "3/8",
+          "accept": [
+            "3/8",
+            "0,375"
+          ],
+          "steps": [
+            "Alle: 4 · 6 = 24",
+            "Grau: 6 + 3 = 9",
+            "9/24 = 3/8   | kürzen mit 3"
+          ],
+          "hint": "Zähle alle Kästchen. Zähle dann die grauen.",
+          "mistake": "9/24 nicht kürzen. Die Aufgabe will den gekürzten Bruch.",
+          "check": {
+            "kind": "value",
+            "expr": "9/24",
+            "result": "3/8"
+          }
+        },
+        {
+          "id": "P3-2",
+          "type": "calc",
+          "points": 1,
+          "prompt": "Schreibe 2 3/4 als Bruch.",
+          "answer": "11/4",
+          "accept": [
+            "11/4"
+          ],
+          "steps": [
+            "2 · 4 + 3 = 11",
+            "2 3/4 = 8/4 + 3/4 = 11/4"
+          ],
+          "hint": "Ganze mal Nenner, dann plus Zähler.",
+          "mistake": "2 · 3 + 4 rechnen. Richtig ist Ganze · Nenner + Zähler.",
+          "check": {
+            "kind": "value",
+            "expr": "2 3/4",
+            "result": "11/4"
+          }
+        },
+        {
+          "id": "P3-3",
+          "type": "calc",
+          "points": 1,
+          "prompt": "Schreibe 29/6 als gemischte Zahl.",
+          "answer": "4 5/6",
+          "accept": [
+            "4 5/6"
+          ],
+          "steps": [
+            "29 : 6 = 4 Rest 5",
+            "29/6 = 24/6 + 5/6 = 4 + 5/6 = 4 5/6"
+          ],
+          "hint": "Wie oft passt 6 in 29? Was bleibt übrig?",
+          "mistake": "Den Rest als Nenner schreiben. Der Nenner bleibt 6.",
+          "check": {
+            "kind": "value",
+            "expr": "29/6",
+            "result": "4 5/6"
+          }
+        },
+        {
+          "id": "P3-4",
+          "type": "calc",
+          "points": 1,
+          "prompt": "Berechne 2/5 von 45 €.",
+          "answer": "18 €",
+          "accept": [
+            "18",
+            "18 €"
+          ],
+          "steps": [
+            "2/5 von 45 € = 2/5 · 45 €",
+            "2/5 · 45 = 90/5 = 18",
+            "Ergebnis: 18 €"
+          ],
+          "hint": "„von“ heißt „mal“.",
+          "mistake": "Nur 45 : 5 = 9 rechnen und das · 2 vergessen.",
+          "check": {
+            "kind": "value",
+            "expr": "2/5*45",
+            "result": "18"
+          }
+        },
+        {
+          "id": "P3-5",
+          "type": "calc",
+          "points": 1,
+          "prompt": "Berechne 7/12 von 1 Stunde in Minuten.",
+          "answer": "35 min",
+          "accept": [
+            "35",
+            "35 min"
+          ],
+          "steps": [
+            "1 h = 60 min",
+            "7/12 von 60 min = 7/12 · 60 min",
+            "7/12 · 60 = 420/12 = 35",
+            "Ergebnis: 35 min"
+          ],
+          "hint": "Eine Stunde hat 60 Minuten.",
+          "mistake": "Mit 100 Minuten rechnen. Eine Stunde hat 60 Minuten.",
+          "check": {
+            "kind": "value",
+            "expr": "7/12*60",
+            "result": "35"
+          }
+        }
+      ],
+      "words": [
+        "Bruch",
+        "Anteil",
+        "von",
+        "gemischte Zahl",
+        "kürzen",
+        "Zähler",
+        "Nenner"
+      ]
+    },
+    {
+      "nr": 4,
+      "group": "pfad",
+      "title": "Die Waage",
+      "task_ref": "A9",
+      "points": 3,
+      "why": "3 Punkte. Die Waage zeigt dir, wie man Gleichungen löst.",
+      "explain": [
+        "Ein Paket wiegt x kg. Eine Kugel wiegt 1 kg.",
+        "Die Waage ist im Gleichgewicht. Links ist so schwer wie rechts.",
+        "Zähle Pakete und Kugeln. Zähle zweimal.",
+        "Schreib: links = rechts. Zum Beispiel 5x + 2 = 2x + 14.",
+        "Nimm auf beiden Seiten das Gleiche weg. Dann bleibt die Waage gerade.",
+        "Schreib jeden Schritt hinter den Kommandostrich, zum Beispiel | − 2x."
+      ],
+      "visual": {
+        "name": "waage",
+        "config": {
+          "left": {
+            "x": 5,
+            "ones": 2
+          },
+          "right": {
+            "x": 2,
+            "ones": 14
+          }
+        }
+      },
+      "example": {
+        "id": "P4-B",
+        "type": "equation",
+        "prompt": "Links: 5 Pakete und 2 Kugeln. Rechts: 2 Pakete und 14 Kugeln. Stelle eine Gleichung auf und löse sie. Wie schwer ist ein Paket?",
+        "steps": [
+          "Links: 5 Pakete und 2 Kugeln: 5x + 2",
+          "Rechts: 2 Pakete und 14 Kugeln: 2x + 14",
+          "5x + 2 = 2x + 14   | − 2x",
+          "3x + 2 = 14   | − 2",
+          "3x = 12   | : 3",
+          "x = 4",
+          "L = {4}",
+          "Antwort: Ein Paket wiegt 4 kg."
+        ],
+        "answer": "5x + 2 = 2x + 14, L = {4}. Ein Paket wiegt 4 kg.",
+        "accept": [
+          "4",
+          "x=4",
+          "L={4}",
+          "4 kg"
+        ],
+        "check": {
+          "kind": "equation",
+          "lhs": "5*x+2",
+          "rhs": "2*x+14",
+          "solution": "4"
+        }
+      },
+      "mistake": "Nur auf einer Seite wegnehmen. Dann kippt die Waage, und die Gleichung stimmt nicht mehr.",
+      "practice": [
+        {
+          "id": "P4-1",
+          "type": "equation",
+          "points": 3,
+          "waage": {
+            "left": {
+              "x": 4,
+              "ones": 1
+            },
+            "right": {
+              "x": 1,
+              "ones": 10
+            }
+          },
+          "prompt": "Links: 4 Pakete und 1 Kugel. Rechts: 1 Paket und 10 Kugeln. Stelle eine Gleichung auf und löse sie. Wie schwer ist ein Paket?",
+          "answer": "4x + 1 = x + 10, L = {3}. Ein Paket wiegt 3 kg.",
+          "accept": [
+            "3",
+            "x=3",
+            "L={3}",
+            "3 kg"
+          ],
+          "steps": [
+            "Links: 4x + 1",
+            "Rechts: x + 10",
+            "4x + 1 = x + 10   | − x",
+            "3x + 1 = 10   | − 1",
+            "3x = 9   | : 3",
+            "x = 3",
+            "L = {3}",
+            "Antwort: Ein Paket wiegt 3 kg."
+          ],
+          "hint": "Nimm erst 1 Paket von beiden Seiten weg.",
+          "mistake": "4x − x = 4 rechnen. Richtig: 4x − x = 3x.",
+          "check": {
+            "kind": "equation",
+            "lhs": "4*x+1",
+            "rhs": "x+10",
+            "solution": "3"
+          }
+        },
+        {
+          "id": "P4-2",
+          "type": "equation",
+          "points": 3,
+          "waage": {
+            "left": {
+              "x": 3,
+              "ones": 4
+            },
+            "right": {
+              "x": 1,
+              "ones": 14
+            }
+          },
+          "prompt": "Links: 3 Pakete und 4 Kugeln. Rechts: 1 Paket und 14 Kugeln. Stelle eine Gleichung auf und löse sie. Wie schwer ist ein Paket?",
+          "answer": "3x + 4 = x + 14, L = {5}. Ein Paket wiegt 5 kg.",
+          "accept": [
+            "5",
+            "x=5",
+            "L={5}",
+            "5 kg"
+          ],
+          "steps": [
+            "Links: 3x + 4",
+            "Rechts: x + 14",
+            "3x + 4 = x + 14   | − x",
+            "2x + 4 = 14   | − 4",
+            "2x = 10   | : 2",
+            "x = 5",
+            "L = {5}",
+            "Antwort: Ein Paket wiegt 5 kg."
+          ],
+          "hint": "Erst die Pakete wegnehmen, dann die Kugeln.",
+          "mistake": "Bei 2x + 4 = 14 zuerst : 2 rechnen. Erst − 4, dann : 2.",
+          "check": {
+            "kind": "equation",
+            "lhs": "3*x+4",
+            "rhs": "x+14",
+            "solution": "5"
+          }
+        },
+        {
+          "id": "P4-3",
+          "type": "equation",
+          "points": 3,
+          "waage": {
+            "left": {
+              "x": 2,
+              "ones": 9
+            },
+            "right": {
+              "x": 5,
+              "ones": 3
+            }
+          },
+          "prompt": "Links: 2 Pakete und 9 Kugeln. Rechts: 5 Pakete und 3 Kugeln. Stelle eine Gleichung auf und löse sie. Wie schwer ist ein Paket?",
+          "answer": "2x + 9 = 5x + 3, L = {2}. Ein Paket wiegt 2 kg.",
+          "accept": [
+            "2",
+            "x=2",
+            "L={2}",
+            "2 kg"
+          ],
+          "steps": [
+            "Links: 2x + 9",
+            "Rechts: 5x + 3",
+            "2x + 9 = 5x + 3   | − 2x",
+            "9 = 3x + 3   | − 3",
+            "6 = 3x   | : 3",
+            "2 = x",
+            "L = {2}",
+            "Antwort: Ein Paket wiegt 2 kg."
+          ],
+          "hint": "Rechts sind mehr Pakete. Nimm links und rechts 2 Pakete weg.",
+          "mistake": "5 Pakete wegnehmen. Links sind nur 2. Nimm immer die kleinere Zahl weg.",
+          "check": {
+            "kind": "equation",
+            "lhs": "2*x+9",
+            "rhs": "5*x+3",
+            "solution": "2"
+          }
+        },
+        {
+          "id": "P4-4",
+          "type": "equation",
+          "points": 3,
+          "waage": {
+            "left": {
+              "x": 6,
+              "ones": 2
+            },
+            "right": {
+              "x": 3,
+              "ones": 14
+            }
+          },
+          "prompt": "Links: 6 Pakete und 2 Kugeln. Rechts: 3 Pakete und 14 Kugeln. Stelle eine Gleichung auf und löse sie. Wie schwer ist ein Paket?",
+          "answer": "6x + 2 = 3x + 14, L = {4}. Ein Paket wiegt 4 kg.",
+          "accept": [
+            "4",
+            "x=4",
+            "L={4}",
+            "4 kg"
+          ],
+          "steps": [
+            "Links: 6x + 2",
+            "Rechts: 3x + 14",
+            "6x + 2 = 3x + 14   | − 3x",
+            "3x + 2 = 14   | − 2",
+            "3x = 12   | : 3",
+            "x = 4",
+            "L = {4}",
+            "Antwort: Ein Paket wiegt 4 kg."
+          ],
+          "hint": "Nimm 3 Pakete von beiden Seiten weg.",
+          "mistake": "Bei 3x = 12 minus 3 rechnen. Richtig ist : 3, denn 3x heißt 3 · x.",
+          "check": {
+            "kind": "equation",
+            "lhs": "6*x+2",
+            "rhs": "3*x+14",
+            "solution": "4"
+          }
+        },
+        {
+          "id": "P4-5",
+          "type": "equation",
+          "points": 3,
+          "waage": {
+            "left": {
+              "x": 5,
+              "ones": 0
+            },
+            "right": {
+              "x": 2,
+              "ones": 9
+            }
+          },
+          "prompt": "Links: 5 Pakete, keine Kugel. Rechts: 2 Pakete und 9 Kugeln. Stelle eine Gleichung auf und löse sie. Wie schwer ist ein Paket?",
+          "answer": "5x = 2x + 9, L = {3}. Ein Paket wiegt 3 kg.",
+          "accept": [
+            "3",
+            "x=3",
+            "L={3}",
+            "3 kg"
+          ],
+          "steps": [
+            "Links: 5x",
+            "Rechts: 2x + 9",
+            "5x = 2x + 9   | − 2x",
+            "3x = 9   | : 3",
+            "x = 3",
+            "L = {3}",
+            "Antwort: Ein Paket wiegt 3 kg."
+          ],
+          "hint": "Links sind keine Kugeln. Nimm nur Pakete weg.",
+          "mistake": "Links eine Kugel dazuzählen. Links liegt aber keine Kugel.",
+          "check": {
+            "kind": "equation",
+            "lhs": "5*x",
+            "rhs": "2*x+9",
+            "solution": "3"
+          }
+        }
+      ],
+      "words": [
+        "Waage",
+        "Gleichgewicht",
+        "Paket",
+        "Kugel",
+        "Gleichung",
+        "Kommandostrich",
+        "Lösungsmenge"
+      ]
+    },
+    {
+      "nr": 5,
+      "group": "pfad",
+      "title": "Zwei Waagen, eine mit Tüten",
+      "task_ref": "A11",
+      "points": 7,
+      "why": "7 Punkte. Zwei Waagen. Eine hat Tüten. Eine Tüte ist eine Klammer.",
+      "explain": [
+        "In einer Tüte liegen Pakete und Kugeln.",
+        "1 Tüte mit 1 Paket und 2 Kugeln: (x + 2).",
+        "2 gleiche Tüten: 2(x + 2).",
+        "Löse zuerst die Klammer auf: 2(x + 2) = 2x + 4.",
+        "Hinter den Strich schreibst du dann | T. T heißt: nur umformen.",
+        "Danach geht es wie in Schritt 4."
+      ],
+      "visual": {
+        "name": "waage",
+        "config": {
+          "left": {
+            "bags": 3,
+            "bag": {
+              "x": 1,
+              "ones": 1
+            },
+            "ones": 0
+          },
+          "right": {
+            "x": 1,
+            "ones": 9
+          }
+        }
+      },
+      "example": {
+        "id": "P5-B",
+        "type": "equation",
+        "prompt": "Links: 3 Tüten, in jeder 1 Paket und 1 Kugel. Rechts: 1 Paket und 9 Kugeln. Stelle eine Gleichung mit Klammer auf und löse sie. Wie schwer ist ein Paket?",
+        "steps": [
+          "Eine Tüte: x + 1",
+          "Links: 3 Tüten: 3(x + 1)",
+          "Rechts: x + 9",
+          "3(x + 1) = x + 9   | T",
+          "3x + 3 = x + 9   | − x",
+          "2x + 3 = 9   | − 3",
+          "2x = 6   | : 2",
+          "x = 3",
+          "L = {3}",
+          "Antwort: Ein Paket wiegt 3 kg."
+        ],
+        "answer": "3(x + 1) = x + 9, L = {3}. Ein Paket wiegt 3 kg.",
+        "accept": [
+          "3",
+          "x=3",
+          "L={3}",
+          "3 kg"
+        ],
+        "check": {
+          "kind": "equation",
+          "lhs": "3*(x+1)",
+          "rhs": "x+9",
+          "solution": "3"
+        }
+      },
+      "mistake": "Nur x mal 3 nehmen. Falsch: 3(x + 1) = 3x + 1. Richtig: 3x + 3.",
+      "practice": [
+        {
+          "id": "P5-1",
+          "type": "equation",
+          "points": 3,
+          "waage": {
+            "left": {
+              "x": 4,
+              "ones": 3
+            },
+            "right": {
+              "x": 2,
+              "ones": 11
+            }
+          },
+          "prompt": "Waage A: Links 4 Pakete und 3 Kugeln. Rechts 2 Pakete und 11 Kugeln. Stelle eine Gleichung auf und löse sie. Wie schwer ist ein Paket?",
+          "answer": "4x + 3 = 2x + 11, L = {4}. Ein Paket wiegt 4 kg.",
+          "accept": [
+            "4",
+            "x=4",
+            "L={4}",
+            "4 kg"
+          ],
+          "steps": [
+            "Links: 4x + 3",
+            "Rechts: 2x + 11",
+            "4x + 3 = 2x + 11   | − 2x",
+            "2x + 3 = 11   | − 3",
+            "2x = 8   | : 2",
+            "x = 4",
+            "L = {4}",
+            "Antwort: Ein Paket wiegt 4 kg."
+          ],
+          "hint": "Diese Waage hat keine Tüten. Rechne wie in Schritt 4.",
+          "mistake": "4x − 2x = 6x rechnen. Richtig: 2x.",
+          "check": {
+            "kind": "equation",
+            "lhs": "4*x+3",
+            "rhs": "2*x+11",
+            "solution": "4"
+          }
+        },
+        {
+          "id": "P5-2",
+          "type": "equation",
+          "points": 4,
+          "waage": {
+            "left": {
+              "bags": 2,
+              "bag": {
+                "x": 1,
+                "ones": 3
+              },
+              "ones": 0
+            },
+            "right": {
+              "x": 1,
+              "ones": 10
+            }
+          },
+          "prompt": "Waage B: Links 2 Tüten, in jeder 1 Paket und 3 Kugeln. Rechts 1 Paket und 10 Kugeln. Stelle eine Gleichung mit Klammer auf und löse sie. Wie schwer ist ein Paket?",
+          "answer": "2(x + 3) = x + 10, L = {4}. Ein Paket wiegt 4 kg.",
+          "accept": [
+            "4",
+            "x=4",
+            "L={4}",
+            "4 kg"
+          ],
+          "steps": [
+            "Eine Tüte: x + 3",
+            "Links: 2 Tüten: 2(x + 3)",
+            "Rechts: x + 10",
+            "2(x + 3) = x + 10   | T",
+            "2x + 6 = x + 10   | − x",
+            "x + 6 = 10   | − 6",
+            "x = 4",
+            "L = {4}",
+            "Antwort: Ein Paket wiegt 4 kg."
+          ],
+          "hint": "Eine Tüte ist x + 3. Zwei Tüten: 2 mal die Klammer.",
+          "mistake": "2x + 3 schreiben. In jeder Tüte sind 3 Kugeln, also 2 · 3 = 6.",
+          "check": {
+            "kind": "equation",
+            "lhs": "2*(x+3)",
+            "rhs": "x+10",
+            "solution": "4"
+          }
+        },
+        {
+          "id": "P5-3",
+          "type": "equation",
+          "points": 4,
+          "waage": {
+            "left": {
+              "bags": 2,
+              "bag": {
+                "x": 1,
+                "ones": 1
+              },
+              "ones": 3
+            },
+            "right": {
+              "x": 1,
+              "ones": 10
+            }
+          },
+          "prompt": "Waage B: Links 2 Tüten (je 1 Paket und 1 Kugel) und 3 Kugeln. Rechts 1 Paket und 10 Kugeln. Stelle eine Gleichung mit Klammer auf und löse sie. Wie schwer ist ein Paket?",
+          "answer": "2(x + 1) + 3 = x + 10, L = {5}. Ein Paket wiegt 5 kg.",
+          "accept": [
+            "5",
+            "x=5",
+            "L={5}",
+            "5 kg"
+          ],
+          "steps": [
+            "Eine Tüte: x + 1",
+            "Links: 2(x + 1) + 3",
+            "Rechts: x + 10",
+            "2(x + 1) + 3 = x + 10   | T",
+            "2x + 2 + 3 = x + 10   | T",
+            "2x + 5 = x + 10   | − x",
+            "x + 5 = 10   | − 5",
+            "x = 5",
+            "L = {5}",
+            "Antwort: Ein Paket wiegt 5 kg."
+          ],
+          "hint": "Die 3 Kugeln liegen neben den Tüten. Sie kommen nicht in die Klammer.",
+          "mistake": "2(x + 1 + 3) schreiben. Die 3 losen Kugeln stehen außerhalb der Klammer.",
+          "check": {
+            "kind": "equation",
+            "lhs": "2*(x+1)+3",
+            "rhs": "x+10",
+            "solution": "5"
+          }
+        },
+        {
+          "id": "P5-4",
+          "type": "equation",
+          "points": 4,
+          "waage": {
+            "left": {
+              "bags": 2,
+              "bag": {
+                "x": 2,
+                "ones": 1
+              },
+              "ones": 0
+            },
+            "right": {
+              "x": 1,
+              "ones": 11
+            }
+          },
+          "prompt": "Waage B: Links 2 Tüten, in jeder 2 Pakete und 1 Kugel. Rechts 1 Paket und 11 Kugeln. Stelle eine Gleichung mit Klammer auf und löse sie. Wie schwer ist ein Paket?",
+          "answer": "2(2x + 1) = x + 11, L = {3}. Ein Paket wiegt 3 kg.",
+          "accept": [
+            "3",
+            "x=3",
+            "L={3}",
+            "3 kg"
+          ],
+          "steps": [
+            "Eine Tüte: 2x + 1",
+            "Links: 2 Tüten: 2(2x + 1)",
+            "Rechts: x + 11",
+            "2(2x + 1) = x + 11   | T",
+            "4x + 2 = x + 11   | − x",
+            "3x + 2 = 11   | − 2",
+            "3x = 9   | : 3",
+            "x = 3",
+            "L = {3}",
+            "Antwort: Ein Paket wiegt 3 kg."
+          ],
+          "hint": "In einer Tüte sind 2 Pakete: 2x + 1.",
+          "mistake": "2(2x + 1) = 2x + 2 schreiben. Richtig: 2 · 2x = 4x, also 4x + 2.",
+          "check": {
+            "kind": "equation",
+            "lhs": "2*(2*x+1)",
+            "rhs": "x+11",
+            "solution": "3"
+          }
+        },
+        {
+          "id": "P5-5",
+          "type": "equation",
+          "points": 4,
+          "waage": {
+            "left": {
+              "x": 5,
+              "ones": 2
+            },
+            "right": {
+              "bags": 2,
+              "bag": {
+                "x": 1,
+                "ones": 4
+              },
+              "ones": 0
+            }
+          },
+          "prompt": "Waage B: Links 5 Pakete und 2 Kugeln. Rechts 2 Tüten, in jeder 1 Paket und 4 Kugeln. Stelle eine Gleichung mit Klammer auf und löse sie. Wie schwer ist ein Paket?",
+          "answer": "5x + 2 = 2(x + 4), L = {2}. Ein Paket wiegt 2 kg.",
+          "accept": [
+            "2",
+            "x=2",
+            "L={2}",
+            "2 kg"
+          ],
+          "steps": [
+            "Links: 5x + 2",
+            "Eine Tüte: x + 4",
+            "Rechts: 2 Tüten: 2(x + 4)",
+            "5x + 2 = 2(x + 4)   | T",
+            "5x + 2 = 2x + 8   | − 2x",
+            "3x + 2 = 8   | − 2",
+            "3x = 6   | : 3",
+            "x = 2",
+            "L = {2}",
+            "Antwort: Ein Paket wiegt 2 kg."
+          ],
+          "hint": "Hier sind die Tüten rechts. Löse zuerst die Klammer rechts auf.",
+          "mistake": "2(x + 4) = 2x + 4 schreiben. Richtig: 2 · 4 = 8, also 2x + 8.",
+          "check": {
+            "kind": "equation",
+            "lhs": "5*x+2",
+            "rhs": "2*(x+4)",
+            "solution": "2"
+          }
+        }
+      ],
+      "words": [
+        "Waage",
+        "Paket",
+        "Kugel",
+        "Klammer",
+        "ausmultiplizieren",
+        "Kommandostrich",
+        "Lösungsmenge"
+      ]
+    },
+    {
+      "nr": 6,
+      "group": "pfad",
+      "title": "Einfache Gleichungen lösen",
+      "task_ref": "A10a–b",
+      "points": 4,
+      "why": "4 Punkte. Zwei kurze Gleichungen. Immer der gleiche Weg.",
+      "explain": [
+        "Im Bild: 4x + 3 = 2x + 11.",
+        "Nimm links und rechts 2 Pakete weg. Dann 3 Kugeln.",
+        "Ohne Waage geht es genauso: Mach auf beiden Seiten das Gleiche.",
+        "Schreib es hinter den Kommandostrich: | − 2x.",
+        "Erst die x auf eine Seite. Dann die Zahlen.",
+        "Zum Schluss teilen. Bei Minus mit Klammer: | : (−6).",
+        "Am Ende steht die Lösungsmenge: L = {4}."
+      ],
+      "visual": {
+        "name": "waage",
+        "config": {
+          "left": {
+            "x": 4,
+            "ones": 3
+          },
+          "right": {
+            "x": 2,
+            "ones": 11
+          }
+        }
+      },
+      "example": {
+        "id": "P6-B",
+        "type": "equation",
+        "prompt": "Löse mit Kommandostrich: −4x + 7 = 2x − 17",
+        "answer": "L = {4}",
+        "accept": [
+          "4",
+          "x=4",
+          "L={4}"
+        ],
+        "steps": [
+          "−4x + 7 = 2x − 17   | − 2x",
+          "−6x + 7 = −17   | − 7",
+          "−6x = −24   | : (−6)",
+          "x = 4",
+          "L = {4}"
+        ],
+        "check": {
+          "kind": "equation",
+          "lhs": "-4*x+7",
+          "rhs": "2*x-17",
+          "solution": "4"
+        }
+      },
+      "mistake": "Beim Teilen durch −6 das Minus vergessen. Minus durch Minus ist plus.",
+      "practice": [
+        {
+          "id": "P6-1",
+          "type": "equation",
+          "points": 2,
+          "prompt": "Löse mit Kommandostrich: 4x − 7 = 21",
+          "answer": "L = {7}",
+          "accept": [
+            "7",
+            "x=7",
+            "L={7}"
+          ],
+          "steps": [
+            "4x − 7 = 21   | + 7",
+            "4x = 28   | : 4",
+            "x = 7",
+            "L = {7}"
+          ],
+          "hint": "Erst | + 7. Dann | : 4.",
+          "mistake": "| − 7 rechnen. Das Gegenteil von − 7 ist + 7.",
+          "check": {
+            "kind": "equation",
+            "lhs": "4*x-7",
+            "rhs": "21",
+            "solution": "7"
+          }
+        },
+        {
+          "id": "P6-2",
+          "type": "equation",
+          "points": 2,
+          "prompt": "Löse mit Kommandostrich: 7x + 5 = 40",
+          "answer": "L = {5}",
+          "accept": [
+            "5",
+            "x=5",
+            "L={5}"
+          ],
+          "steps": [
+            "7x + 5 = 40   | − 5",
+            "7x = 35   | : 7",
+            "x = 5",
+            "L = {5}"
+          ],
+          "hint": "Erst die 5 weg, dann durch 7 teilen.",
+          "mistake": "Zuerst : 7 rechnen. Dann musst du auch die 5 teilen.",
+          "check": {
+            "kind": "equation",
+            "lhs": "7*x+5",
+            "rhs": "40",
+            "solution": "5"
+          }
+        },
+        {
+          "id": "P6-3",
+          "type": "equation",
+          "points": 2,
+          "prompt": "Löse mit Kommandostrich: −5x + 6 = 2x − 22",
+          "answer": "L = {4}",
+          "accept": [
+            "4",
+            "x=4",
+            "L={4}"
+          ],
+          "steps": [
+            "−5x + 6 = 2x − 22   | − 2x",
+            "−7x + 6 = −22   | − 6",
+            "−7x = −28   | : (−7)",
+            "x = 4",
+            "L = {4}"
+          ],
+          "hint": "Bring die x nach links: | − 2x.",
+          "mistake": "−5x − 2x = −3x rechnen. Richtig: −5x − 2x = −7x.",
+          "check": {
+            "kind": "equation",
+            "lhs": "-5*x+6",
+            "rhs": "2*x-22",
+            "solution": "4"
+          }
+        },
+        {
+          "id": "P6-4",
+          "type": "equation",
+          "points": 2,
+          "prompt": "Löse mit Kommandostrich: 8x − 3 = 5x + 15",
+          "answer": "L = {6}",
+          "accept": [
+            "6",
+            "x=6",
+            "L={6}"
+          ],
+          "steps": [
+            "8x − 3 = 5x + 15   | − 5x",
+            "3x − 3 = 15   | + 3",
+            "3x = 18   | : 3",
+            "x = 6",
+            "L = {6}"
+          ],
+          "hint": "Nimm auf beiden Seiten 5x weg.",
+          "mistake": "−3 + 15 = 12 rechnen. Bei | + 3 wird es 15 + 3 = 18.",
+          "check": {
+            "kind": "equation",
+            "lhs": "8*x-3",
+            "rhs": "5*x+15",
+            "solution": "6"
+          }
+        },
+        {
+          "id": "P6-5",
+          "type": "equation",
+          "points": 2,
+          "prompt": "Löse mit Kommandostrich: −3x − 4 = x + 12",
+          "answer": "L = {−4}",
+          "accept": [
+            "-4",
+            "x=-4",
+            "L={-4}"
+          ],
+          "steps": [
+            "−3x − 4 = x + 12   | − x",
+            "−4x − 4 = 12   | + 4",
+            "−4x = 16   | : (−4)",
+            "x = −4",
+            "L = {−4}"
+          ],
+          "hint": "Die Lösung darf negativ sein.",
+          "mistake": "16 : (−4) = 4 rechnen. Plus durch Minus ist minus: −4.",
+          "check": {
+            "kind": "equation",
+            "lhs": "-3*x-4",
+            "rhs": "x+12",
+            "solution": "-4"
+          }
+        }
+      ],
+      "words": [
+        "Gleichung",
+        "Kommandostrich",
+        "Seite",
+        "Lösung",
+        "Lösungsmenge",
+        "Vorzeichen"
+      ]
+    },
+    {
+      "nr": 7,
+      "group": "pfad",
+      "title": "Terme umformen",
+      "task_ref": "A7a–f",
+      "points": 6,
+      "why": "6 Punkte. Sechs kurze Aufgaben. Jede bringt 1 Punkt.",
+      "explain": [
+        "Im Bild: ein Rechteck. Es ist 3 breit und x + 4 lang.",
+        "Fläche: 3(x + 4) = 3 · x + 3 · 4 = 3x + 12.",
+        "Ausmultiplizieren: Die Zahl vor der Klammer mal jedes Glied.",
+        "Minus mal Minus ist plus: (−5) · (−7) = 35.",
+        "Zusammenfassen: nur gleiche Buchstaben. 5a + 2a = 7a.",
+        "Ausklammern ist der Weg zurück: 6x + 9 = 3(2x + 3).",
+        "Geschickt rechnen: 13 · 102 = 13 · (100 + 2)."
+      ],
+      "visual": {
+        "name": "flaeche",
+        "config": {
+          "mode": "a(b+c)",
+          "a": "3",
+          "b": "x",
+          "c": "4"
+        }
+      },
+      "example": {
+        "id": "P7-B",
+        "type": "term",
+        "prompt": "Multipliziere aus: −4(3x − 5)",
+        "answer": "−12x + 20",
+        "accept": [
+          "-12x+20",
+          "20-12x"
+        ],
+        "steps": [
+          "−4(3x − 5) = −4 · 3x + (−4) · (−5)",
+          "= −12x + 20"
+        ],
+        "check": {
+          "kind": "identity",
+          "left": "-4*(3*x-5)",
+          "right": "-12*x+20"
+        }
+      },
+      "mistake": "Nur das erste Glied malnehmen: −5(2x − 7) = −10x − 7. Richtig: −10x + 35.",
+      "practice": [
+        {
+          "id": "P7-1",
+          "type": "term",
+          "points": 1,
+          "prompt": "Vereinfache: 3 · a · (−5) · b",
+          "answer": "−15ab",
+          "accept": [
+            "-15ab",
+            "-15*a*b"
+          ],
+          "steps": [
+            "3 · a · (−5) · b = 3 · (−5) · a · b   | Zahlen nach vorne",
+            "= −15ab"
+          ],
+          "hint": "Erst die Zahlen malnehmen. Dann die Buchstaben dahinter.",
+          "mistake": "Das Minus vergessen. 3 · (−5) = −15.",
+          "check": {
+            "kind": "identity",
+            "left": "3*a*(-5)*b",
+            "right": "-15*a*b"
+          }
+        },
+        {
+          "id": "P7-2",
+          "type": "term",
+          "points": 1,
+          "prompt": "Fasse zusammen: 4x + 2y − 3x + 5 − 6y − 1",
+          "answer": "x − 4y + 4",
+          "accept": [
+            "x-4y+4",
+            "1x-4y+4"
+          ],
+          "steps": [
+            "4x + 2y − 3x + 5 − 6y − 1 = 4x − 3x + 2y − 6y + 5 − 1   | ordnen",
+            "= x − 4y + 4"
+          ],
+          "hint": "Markiere alle x, alle y und alle Zahlen in Farbe.",
+          "mistake": "Das Vorzeichen geht nicht mit. Es gehört immer zum Glied dahinter: − 6y.",
+          "check": {
+            "kind": "identity",
+            "left": "4*x+2*y-3*x+5-6*y-1",
+            "right": "x-4*y+4"
+          }
+        },
+        {
+          "id": "P7-3",
+          "type": "term",
+          "points": 1,
+          "prompt": "Multipliziere aus: −3(4x − 6)",
+          "answer": "−12x + 18",
+          "accept": [
+            "-12x+18",
+            "18-12x"
+          ],
+          "steps": [
+            "−3(4x − 6) = −3 · 4x + (−3) · (−6)",
+            "= −12x + 18"
+          ],
+          "hint": "−3 mal jedes Glied in der Klammer.",
+          "mistake": "(−3) · (−6) = −18 rechnen. Minus mal Minus ist plus.",
+          "check": {
+            "kind": "identity",
+            "left": "-3*(4*x-6)",
+            "right": "-12*x+18"
+          }
+        },
+        {
+          "id": "P7-4",
+          "type": "term",
+          "points": 1,
+          "prompt": "Multipliziere aus: 2x(5x − 3y)",
+          "answer": "10x² − 6xy",
+          "accept": [
+            "10x²-6xy",
+            "10x^2-6xy"
+          ],
+          "steps": [
+            "2x(5x − 3y) = 2x · 5x − 2x · 3y",
+            "= 10x² − 6xy"
+          ],
+          "hint": "x · x = x².",
+          "mistake": "2x · 5x = 10x rechnen. Richtig: 10x².",
+          "check": {
+            "kind": "identity",
+            "left": "2*x*(5*x-3*y)",
+            "right": "10*x**2-6*x*y"
+          }
+        },
+        {
+          "id": "P7-5",
+          "type": "term",
+          "points": 1,
+          "prompt": "Klammere den größten gemeinsamen Faktor aus: 15a² − 10a",
+          "answer": "5a(3a − 2)",
+          "accept": [
+            "5a(3a-2)",
+            "5a*(3a-2)"
+          ],
+          "steps": [
+            "Größter gemeinsamer Faktor: 5a",
+            "15a² − 10a = 5a · 3a − 5a · 2",
+            "= 5a(3a − 2)"
+          ],
+          "hint": "Welche Zahl teilt 15 und 10? Steckt a in beiden?",
+          "mistake": "Nur 5 ausklammern: 5(3a² − 2a). Das a geht auch noch.",
+          "check": {
+            "kind": "identity",
+            "left": "15*a**2-10*a",
+            "right": "5*a*(3*a-2)"
+          }
+        },
+        {
+          "id": "P7-6",
+          "type": "calc",
+          "points": 1,
+          "prompt": "Rechne geschickt: 17 · 103",
+          "answer": "1751",
+          "accept": [
+            "1751"
+          ],
+          "steps": [
+            "17 · 103 = 17 · (100 + 3)",
+            "= 17 · 100 + 17 · 3",
+            "= 1700 + 51",
+            "= 1751"
+          ],
+          "hint": "Schreib 103 als 100 + 3.",
+          "mistake": "17 · 100 + 3 = 1703 rechnen. Die 3 muss auch mal 17.",
+          "check": {
+            "kind": "value",
+            "expr": "17*103",
+            "result": "1751"
+          }
+        }
+      ],
+      "words": [
+        "Term",
+        "ausmultiplizieren",
+        "ausklammern",
+        "zusammenfassen",
+        "Distributivgesetz",
+        "Glied",
+        "Faktor"
+      ]
+    },
+    {
+      "nr": 8,
+      "group": "pfad",
+      "title": "Binomische Formeln",
+      "task_ref": "A8a–c",
+      "points": 3,
+      "why": "3 Punkte. Drei Formeln lernen, dann geht es schnell.",
+      "explain": [
+        "Im Bild: ein Quadrat mit der Seite x + 3.",
+        "Es hat 4 Teile: x², 3x, 3x und 9.",
+        "Also: (x + 3)² = x² + 6x + 9.",
+        "1. Formel: (a + b)² = a² + 2ab + b²",
+        "2. Formel: (a − b)² = a² − 2ab + b²",
+        "3. Formel: (a + b)(a − b) = a² − b²",
+        "Vergiss das Mittelglied 2ab nicht."
+      ],
+      "visual": {
+        "name": "flaeche",
+        "config": {
+          "mode": "(a+b)²",
+          "a": "x",
+          "b": "3"
+        }
+      },
+      "example": {
+        "id": "P8-B",
+        "type": "term",
+        "prompt": "Multipliziere aus: (x + 5)²",
+        "answer": "x² + 10x + 25",
+        "accept": [
+          "x²+10x+25",
+          "x^2+10x+25"
+        ],
+        "steps": [
+          "(a + b)² = a² + 2ab + b²   | 1. binomische Formel",
+          "(x + 5)² = x² + 2 · x · 5 + 5²",
+          "= x² + 10x + 25"
+        ],
+        "check": {
+          "kind": "identity",
+          "left": "(x+5)**2",
+          "right": "x**2+10*x+25"
+        }
+      },
+      "mistake": "(x + 7)² = x² + 49 rechnen. Das Mittelglied 14x fehlt.",
+      "practice": [
+        {
+          "id": "P8-1",
+          "type": "term",
+          "points": 1,
+          "prompt": "Multipliziere aus: (x + 4)²",
+          "answer": "x² + 8x + 16",
+          "accept": [
+            "x²+8x+16",
+            "x^2+8x+16"
+          ],
+          "steps": [
+            "(a + b)² = a² + 2ab + b²   | 1. binomische Formel",
+            "(x + 4)² = x² + 2 · x · 4 + 4²",
+            "= x² + 8x + 16"
+          ],
+          "hint": "a = x und b = 4. Vergiss 2 · x · 4 nicht.",
+          "mistake": "Das Mittelglied 8x vergessen.",
+          "check": {
+            "kind": "identity",
+            "left": "(x+4)**2",
+            "right": "x**2+8*x+16"
+          }
+        },
+        {
+          "id": "P8-2",
+          "type": "term",
+          "points": 1,
+          "prompt": "Multipliziere aus: (x − 6)²",
+          "answer": "x² − 12x + 36",
+          "accept": [
+            "x²-12x+36",
+            "x^2-12x+36"
+          ],
+          "steps": [
+            "(a − b)² = a² − 2ab + b²   | 2. binomische Formel",
+            "(x − 6)² = x² − 2 · x · 6 + 6²",
+            "= x² − 12x + 36"
+          ],
+          "hint": "Minus in der Klammer: 2. Formel.",
+          "mistake": "Am Ende − 36 schreiben. 6² = 36 ist immer plus.",
+          "check": {
+            "kind": "identity",
+            "left": "(x-6)**2",
+            "right": "x**2-12*x+36"
+          }
+        },
+        {
+          "id": "P8-3",
+          "type": "term",
+          "points": 1,
+          "prompt": "Multipliziere aus: (2a + 3)²",
+          "answer": "4a² + 12a + 9",
+          "accept": [
+            "4a²+12a+9",
+            "4a^2+12a+9"
+          ],
+          "steps": [
+            "(a + b)² = a² + 2ab + b²   | 1. binomische Formel",
+            "(2a + 3)² = (2a)² + 2 · 2a · 3 + 3²",
+            "= 4a² + 12a + 9"
+          ],
+          "hint": "Hier ist a = 2a. Setz Klammern: (2a)².",
+          "mistake": "(2a)² = 2a² rechnen. Richtig: (2a)² = 4a².",
+          "check": {
+            "kind": "identity",
+            "left": "(2*a+3)**2",
+            "right": "4*a**2+12*a+9"
+          }
+        },
+        {
+          "id": "P8-4",
+          "type": "term",
+          "points": 1,
+          "prompt": "Multipliziere aus: (4x − 1)²",
+          "answer": "16x² − 8x + 1",
+          "accept": [
+            "16x²-8x+1",
+            "16x^2-8x+1"
+          ],
+          "steps": [
+            "(a − b)² = a² − 2ab + b²   | 2. binomische Formel",
+            "(4x − 1)² = (4x)² − 2 · 4x · 1 + 1²",
+            "= 16x² − 8x + 1"
+          ],
+          "hint": "(4x)² = 4x · 4x.",
+          "mistake": "Das Mittelglied mit 4x statt 8x schreiben. 2 · 4x · 1 = 8x.",
+          "check": {
+            "kind": "identity",
+            "left": "(4*x-1)**2",
+            "right": "16*x**2-8*x+1"
+          }
+        },
+        {
+          "id": "P8-5",
+          "type": "term",
+          "points": 1,
+          "prompt": "Multipliziere aus: (3x + 5)(3x − 5)",
+          "answer": "9x² − 25",
+          "accept": [
+            "9x²-25",
+            "9x^2-25"
+          ],
+          "steps": [
+            "(a + b)(a − b) = a² − b²   | 3. binomische Formel",
+            "(3x + 5)(3x − 5) = (3x)² − 5²",
+            "= 9x² − 25"
+          ],
+          "hint": "Einmal plus, einmal minus: 3. Formel.",
+          "mistake": "Ein Mittelglied schreiben. Bei der 3. Formel gibt es keins.",
+          "check": {
+            "kind": "identity",
+            "left": "(3*x+5)*(3*x-5)",
+            "right": "9*x**2-25"
+          }
+        },
+        {
+          "id": "P8-6",
+          "type": "term",
+          "points": 1,
+          "prompt": "Multipliziere aus: (a − 7)(a + 7)",
+          "answer": "a² − 49",
+          "accept": [
+            "a²-49",
+            "a^2-49"
+          ],
+          "steps": [
+            "(a + b)(a − b) = a² − b²   | 3. binomische Formel",
+            "(a − 7)(a + 7) = a² − 7²",
+            "= a² − 49"
+          ],
+          "hint": "Die Reihenfolge der Klammern ist egal.",
+          "mistake": "a² + 49 schreiben. Bei der 3. Formel steht minus.",
+          "check": {
+            "kind": "identity",
+            "left": "(a-7)*(a+7)",
+            "right": "a**2-49"
+          }
+        }
+      ],
+      "words": [
+        "binomische Formel",
+        "ausmultiplizieren",
+        "Klammer",
+        "Glied",
+        "Summe",
+        "Differenz"
+      ]
+    },
+    {
+      "nr": 9,
+      "group": "pfad",
+      "title": "Mit Brüchen rechnen",
+      "task_ref": "A5a–d",
+      "points": 8,
+      "why": "8 Punkte. Plus, minus, mal, geteilt. Je 2 Punkte.",
+      "explain": [
+        "Im Bild: 3/4 und 5/6. Teile beide Streifen in 12 Teile.",
+        "3/4 = 9/12 und 5/6 = 10/12. 12 ist der Hauptnenner.",
+        "Plus und minus: erst gleiche Nenner. Dann nur die Zähler rechnen.",
+        "Mal: Zähler mal Zähler, Nenner mal Nenner. Vorher kürzen.",
+        "Geteilt: mal den Kehrwert. Aus 3/7 wird 7/3.",
+        "Am Ende kürzen. Größer als 1? Schreib eine gemischte Zahl."
+      ],
+      "visual": {
+        "name": "bruchstreifen",
+        "config": {
+          "mode": "hauptnenner",
+          "a": "3/4",
+          "b": "5/6"
+        }
+      },
+      "example": {
+        "id": "P9-B",
+        "type": "calc",
+        "prompt": "Berechne: 2/3 + 3/4",
+        "answer": "1 5/12",
+        "accept": [
+          "1 5/12",
+          "17/12"
+        ],
+        "steps": [
+          "Hauptnenner: 12",
+          "2/3 + 3/4 = 8/12 + 9/12",
+          "= 17/12",
+          "= 1 5/12"
+        ],
+        "check": {
+          "kind": "value",
+          "expr": "2/3+3/4",
+          "result": "1 5/12"
+        }
+      },
+      "mistake": "Die Nenner addieren: 3/4 + 5/6 = 8/10. Falsch! Erst gleiche Nenner machen.",
+      "practice": [
+        {
+          "id": "P9-1",
+          "type": "calc",
+          "points": 2,
+          "prompt": "Berechne: 5/6 + 7/9",
+          "answer": "1 11/18",
+          "accept": [
+            "1 11/18",
+            "29/18"
+          ],
+          "steps": [
+            "Hauptnenner: 18",
+            "5/6 + 7/9 = 15/18 + 14/18",
+            "= 29/18",
+            "= 1 11/18"
+          ],
+          "hint": "Welche Zahl ist in der 6er- und 9er-Reihe? 6, 12, 18 …",
+          "mistake": "29/18 stehen lassen. Die Aufgabe will eine gemischte Zahl.",
+          "check": {
+            "kind": "value",
+            "expr": "5/6+7/9",
+            "result": "1 11/18"
+          }
+        },
+        {
+          "id": "P9-2",
+          "type": "calc",
+          "points": 2,
+          "prompt": "Berechne: 9/10 − 2/15",
+          "answer": "23/30",
+          "accept": [
+            "23/30"
+          ],
+          "steps": [
+            "Hauptnenner: 30",
+            "9/10 − 2/15 = 27/30 − 4/30",
+            "= 23/30"
+          ],
+          "hint": "Der Hauptnenner ist 30.",
+          "mistake": "Nur den Nenner erweitern: 9/10 = 9/30. Zähler und Nenner mal 3.",
+          "check": {
+            "kind": "value",
+            "expr": "9/10-2/15",
+            "result": "23/30"
+          }
+        },
+        {
+          "id": "P9-3",
+          "type": "calc",
+          "points": 2,
+          "prompt": "Berechne: 14/15 · 5/21",
+          "answer": "2/9",
+          "accept": [
+            "2/9"
+          ],
+          "steps": [
+            "14/15 · 5/21 = (14 · 5)/(15 · 21)   | kürzen: 14 und 21 mit 7, 5 und 15 mit 5",
+            "= (2 · 1)/(3 · 3)",
+            "= 2/9"
+          ],
+          "hint": "Erst über Kreuz kürzen. Dann malnehmen.",
+          "mistake": "Erst 70/315 ausrechnen. Das geht, ist aber schwer zu kürzen.",
+          "check": {
+            "kind": "value",
+            "expr": "14/15*5/21",
+            "result": "2/9"
+          }
+        },
+        {
+          "id": "P9-4",
+          "type": "calc",
+          "points": 2,
+          "prompt": "Berechne: 8/15 : 4/5",
+          "answer": "2/3",
+          "accept": [
+            "2/3"
+          ],
+          "steps": [
+            "8/15 : 4/5 = 8/15 · 5/4   | mal den Kehrwert",
+            "= (8 · 5)/(15 · 4)   | kürzen: 8 und 4 mit 4, 5 und 15 mit 5",
+            "= (2 · 1)/(3 · 1)",
+            "= 2/3"
+          ],
+          "hint": "Dreh den zweiten Bruch um. Dann mal.",
+          "mistake": "Den ersten Bruch umdrehen. Nur der zweite wird zum Kehrwert.",
+          "check": {
+            "kind": "value",
+            "expr": "8/15/(4/5)",
+            "result": "2/3"
+          }
+        },
+        {
+          "id": "P9-5",
+          "type": "calc",
+          "points": 2,
+          "prompt": "Berechne: 5/8 : 5/12",
+          "answer": "1 1/2",
+          "accept": [
+            "1 1/2",
+            "3/2",
+            "1,5"
+          ],
+          "steps": [
+            "5/8 : 5/12 = 5/8 · 12/5   | mal den Kehrwert",
+            "= (5 · 12)/(8 · 5)   | kürzen: 5 und 5 mit 5, 12 und 8 mit 4",
+            "= (1 · 3)/(2 · 1)",
+            "= 3/2",
+            "= 1 1/2"
+          ],
+          "hint": "Kehrwert von 5/12 ist 12/5.",
+          "mistake": "Nur die Zähler teilen: 5 : 5 = 1, also 1/8. Das ist falsch.",
+          "check": {
+            "kind": "value",
+            "expr": "5/8/(5/12)",
+            "result": "1 1/2"
+          }
+        }
+      ],
+      "words": [
+        "Hauptnenner",
+        "gleichnamig",
+        "erweitern",
+        "kürzen",
+        "Kehrwert",
+        "gemischte Zahl",
+        "Zähler",
+        "Nenner"
+      ]
+    },
+    {
+      "nr": 10,
+      "group": "pfad",
+      "title": "Sachaufgabe mit Gleichung",
+      "task_ref": "A12a",
+      "points": 4,
+      "why": "4 Punkte. Mit diesem Schritt hast du 50 Punkte.",
+      "explain": [
+        "Im Bild: Mia startet bei 150, Tim bei 390.",
+        "Was ist gesucht? Die Zahl der Wochen. Das ist x.",
+        "Mia: Start 150, jede Woche 25 mehr. Term: 150 + 25x.",
+        "Tim: Start 390, jede Woche 5 mehr. Term: 390 + 5x.",
+        "Gleich viele heißt: Term = Term.",
+        "Löse mit Kommandostrich. Mach die Probe.",
+        "Schreib einen Antwortsatz. Er bringt Punkte."
+      ],
+      "visual": {
+        "name": "zahlenstrahl",
+        "config": {
+          "min": "0",
+          "max": "500",
+          "step": "50",
+          "points": [
+            "150",
+            "390",
+            "450"
+          ],
+          "labels": [
+            "Mia am Start",
+            "Tim am Start",
+            "beide nach 12 Wochen"
+          ],
+          "caption": "Abonnenten von Mia und Tim"
+        }
+      },
+      "example": {
+        "id": "P10-B",
+        "type": "equation",
+        "prompt": "Mia hat 150 Abonnenten. Jede Woche kommen 25 dazu. Tim hat 390 Abonnenten. Jede Woche kommen 5 dazu. Nach wie vielen Wochen haben beide gleich viele? Wie viele sind es dann?",
+        "answer": "Nach 12 Wochen haben beide 450 Abonnenten.",
+        "accept": [
+          "12",
+          "x=12",
+          "L={12}"
+        ],
+        "steps": [
+          "x: Anzahl der Wochen",
+          "Mia: 150 + 25x",
+          "Tim: 390 + 5x",
+          "150 + 25x = 390 + 5x   | − 5x",
+          "150 + 20x = 390   | − 150",
+          "20x = 240   | : 20",
+          "x = 12",
+          "L = {12}",
+          "Probe:",
+          "150 + 25 · 12 = 450",
+          "390 + 5 · 12 = 450 wahr",
+          "Antwort: Nach 12 Wochen haben beide gleich viele, nämlich 450 Abonnenten."
+        ],
+        "check": {
+          "kind": "equation",
+          "lhs": "150+25*x",
+          "rhs": "390+5*x",
+          "solution": "12"
+        }
+      },
+      "mistake": "Nur x = 12 schreiben. Die Frage will auch die Zahl der Abonnenten und einen Antwortsatz.",
+      "practice": [
+        {
+          "id": "P10-1",
+          "type": "equation",
+          "points": 4,
+          "prompt": "Ali hat 100 Abonnenten. Jede Woche kommen 20 dazu. Ben hat 300 Abonnenten. Jede Woche kommen 10 dazu. Nach wie vielen Wochen haben beide gleich viele? Tippe die Zahl der Wochen ein.",
+          "answer": "Nach 20 Wochen haben beide 500 Abonnenten.",
+          "accept": [
+            "20",
+            "x=20",
+            "L={20}"
+          ],
+          "steps": [
+            "x: Anzahl der Wochen",
+            "Ali: 100 + 20x",
+            "Ben: 300 + 10x",
+            "100 + 20x = 300 + 10x   | − 10x",
+            "100 + 10x = 300   | − 100",
+            "10x = 200   | : 10",
+            "x = 20",
+            "L = {20}",
+            "Probe:",
+            "100 + 20 · 20 = 500",
+            "300 + 10 · 20 = 500 wahr",
+            "Antwort: Nach 20 Wochen haben beide gleich viele, nämlich 500 Abonnenten."
+          ],
+          "hint": "Wer hat am Start wie viele? Wie viele kommen pro Woche dazu?",
+          "mistake": "Die Abonnenten vergessen. Setz x = 20 ein: 100 + 20 · 20 = 500.",
+          "check": {
+            "kind": "equation",
+            "lhs": "100+20*x",
+            "rhs": "300+10*x",
+            "solution": "20"
+          }
+        },
+        {
+          "id": "P10-2",
+          "type": "equation",
+          "points": 4,
+          "prompt": "Sara hat 80 Abonnenten. Jede Woche kommen 15 dazu. Lina hat 230 Abonnenten. Jede Woche kommen 9 dazu. Nach wie vielen Wochen haben beide gleich viele? Tippe die Zahl der Wochen ein.",
+          "answer": "Nach 25 Wochen haben beide 455 Abonnenten.",
+          "accept": [
+            "25",
+            "x=25",
+            "L={25}"
+          ],
+          "steps": [
+            "x: Anzahl der Wochen",
+            "Sara: 80 + 15x",
+            "Lina: 230 + 9x",
+            "80 + 15x = 230 + 9x   | − 9x",
+            "80 + 6x = 230   | − 80",
+            "6x = 150   | : 6",
+            "x = 25",
+            "L = {25}",
+            "Probe:",
+            "80 + 15 · 25 = 455",
+            "230 + 9 · 25 = 455 wahr",
+            "Antwort: Nach 25 Wochen haben beide gleich viele, nämlich 455 Abonnenten."
+          ],
+          "hint": "Pro Woche gehört zu x: 15x und 9x.",
+          "mistake": "80x + 15 schreiben. Die Zahl pro Woche gehört zum x.",
+          "check": {
+            "kind": "equation",
+            "lhs": "80+15*x",
+            "rhs": "230+9*x",
+            "solution": "25"
+          }
+        },
+        {
+          "id": "P10-3",
+          "type": "equation",
+          "points": 4,
+          "prompt": "Emil hat 40 € gespart. Er spart jede Woche 6 € dazu. Nora hat 85 € gespart. Sie spart jede Woche 3 € dazu. Nach wie vielen Wochen haben beide gleich viel Geld? Tippe die Zahl der Wochen ein.",
+          "answer": "Nach 15 Wochen haben beide 130 €.",
+          "accept": [
+            "15",
+            "x=15",
+            "L={15}"
+          ],
+          "steps": [
+            "x: Anzahl der Wochen",
+            "Emil: 40 + 6x",
+            "Nora: 85 + 3x",
+            "40 + 6x = 85 + 3x   | − 3x",
+            "40 + 3x = 85   | − 40",
+            "3x = 45   | : 3",
+            "x = 15",
+            "L = {15}",
+            "Probe:",
+            "40 + 6 · 15 = 130",
+            "85 + 3 · 15 = 130 wahr",
+            "Antwort: Nach 15 Wochen haben beide gleich viel, nämlich 130 €."
+          ],
+          "hint": "Genau wie bei den Abonnenten. Nur mit Euro.",
+          "mistake": "Bei | − 3x links 6x − 3x = 2x rechnen. Richtig: 3x.",
+          "check": {
+            "kind": "equation",
+            "lhs": "40+6*x",
+            "rhs": "85+3*x",
+            "solution": "15"
+          }
+        },
+        {
+          "id": "P10-4",
+          "type": "equation",
+          "points": 4,
+          "prompt": "Kanal A hat 500 Abonnenten. Jede Woche kommen 40 dazu. Kanal B hat 1100 Abonnenten. Jede Woche kommen 25 dazu. Nach wie vielen Wochen haben beide gleich viele? Tippe die Zahl der Wochen ein.",
+          "answer": "Nach 40 Wochen haben beide 2100 Abonnenten.",
+          "accept": [
+            "40",
+            "x=40",
+            "L={40}"
+          ],
+          "steps": [
+            "x: Anzahl der Wochen",
+            "Kanal A: 500 + 40x",
+            "Kanal B: 1100 + 25x",
+            "500 + 40x = 1100 + 25x   | − 25x",
+            "500 + 15x = 1100   | − 500",
+            "15x = 600   | : 15",
+            "x = 40",
+            "L = {40}",
+            "Probe:",
+            "500 + 40 · 40 = 2100",
+            "1100 + 25 · 40 = 2100 wahr",
+            "Antwort: Nach 40 Wochen haben beide gleich viele, nämlich 2100 Abonnenten."
+          ],
+          "hint": "600 : 15: Wie oft passt 15 in 600?",
+          "mistake": "Die Probe weglassen. Mit der Probe siehst du Fehler sofort.",
+          "check": {
+            "kind": "equation",
+            "lhs": "500+40*x",
+            "rhs": "1100+25*x",
+            "solution": "40"
+          }
+        },
+        {
+          "id": "P10-5",
+          "type": "equation",
+          "points": 4,
+          "prompt": "Jan hat 900 Abonnenten. Jede Woche verliert er 20. Eva hat 300 Abonnenten. Jede Woche kommen 30 dazu. Nach wie vielen Wochen haben beide gleich viele? Tippe die Zahl der Wochen ein.",
+          "answer": "Nach 12 Wochen haben beide 660 Abonnenten.",
+          "accept": [
+            "12",
+            "x=12",
+            "L={12}"
+          ],
+          "steps": [
+            "x: Anzahl der Wochen",
+            "Jan: 900 − 20x",
+            "Eva: 300 + 30x",
+            "900 − 20x = 300 + 30x   | − 30x",
+            "900 − 50x = 300   | − 900",
+            "−50x = −600   | : (−50)",
+            "x = 12",
+            "L = {12}",
+            "Probe:",
+            "900 − 20 · 12 = 660",
+            "300 + 30 · 12 = 660 wahr",
+            "Antwort: Nach 12 Wochen haben beide gleich viele, nämlich 660 Abonnenten."
+          ],
+          "hint": "Verlieren heißt minus: 900 − 20x.",
+          "mistake": "900 + 20x schreiben. Jan verliert Abonnenten, also minus.",
+          "check": {
+            "kind": "equation",
+            "lhs": "900-20*x",
+            "rhs": "300+30*x",
+            "solution": "12"
+          }
+        }
+      ],
+      "words": [
+        "gesucht",
+        "gegeben",
+        "Variable",
+        "Gleichung",
+        "Probe",
+        "Antwortsatz",
+        "Abonnenten"
+      ]
+    },
+    {
+      "nr": 11,
+      "group": "puffer",
+      "title": "Brüche vergleichen",
+      "task_ref": "A3",
+      "points": 4,
+      "why": "4 Punkte extra. Sie geben dir Sicherheit.",
+      "explain": [
+        "Im Bild: 4/5 und 7/9 als Streifen.",
+        "Gleicher Nenner? Dann vergleichst du nur die Zähler.",
+        "Verschiedene Nenner? Erst den Hauptnenner suchen.",
+        "4/5 = 36/45 und 7/9 = 35/45. Also 4/5 > 7/9.",
+        "Manchmal hilft kürzen: 20/24 = 5/6 und 10/12 = 5/6.",
+        "Bei Minus: Die Zahl näher an 0 ist größer. −8/12 > −9/12.",
+        "Die Spitze von < zeigt zur kleineren Zahl."
+      ],
+      "visual": {
+        "name": "bruchstreifen",
+        "config": {
+          "mode": "vergleichen",
+          "a": "4/5",
+          "b": "7/9"
+        }
+      },
+      "example": {
+        "id": "P11-B",
+        "type": "compare",
+        "prompt": "Vergleiche 2/3 und 5/8. Begründe mit einer Rechnung und setze <, > oder = ein.",
+        "answer": "2/3 > 5/8",
+        "accept": [
+          ">"
+        ],
+        "steps": [
+          "Hauptnenner: 24",
+          "2/3 = 16/24",
+          "5/8 = 15/24",
+          "16/24 > 15/24",
+          "2/3 > 5/8"
+        ],
+        "check": {
+          "kind": "compare",
+          "a": "2/3",
+          "b": "5/8",
+          "sign": ">"
+        }
+      },
+      "mistake": "Nur die Nenner ansehen: 7/9 > 4/5, weil 9 größer ist. Das ist falsch.",
+      "practice": [
+        {
+          "id": "P11-1",
+          "type": "compare",
+          "points": 1,
+          "prompt": "Vergleiche 3/4 und 5/7. Begründe mit einer Rechnung und setze <, > oder = ein.",
+          "answer": "3/4 > 5/7",
+          "accept": [
+            ">"
+          ],
+          "steps": [
+            "Hauptnenner: 28",
+            "3/4 = 21/28",
+            "5/7 = 20/28",
+            "21/28 > 20/28",
+            "3/4 > 5/7"
+          ],
+          "hint": "4 · 7 = 28. Das ist der Hauptnenner.",
+          "mistake": "Zähler vergleichen, ohne zu erweitern: 3 < 5. Das zählt nicht.",
+          "check": {
+            "kind": "compare",
+            "a": "3/4",
+            "b": "5/7",
+            "sign": ">"
+          }
+        },
+        {
+          "id": "P11-2",
+          "type": "compare",
+          "points": 1,
+          "prompt": "Vergleiche 5/6 und 7/8. Begründe mit einer Rechnung und setze <, > oder = ein.",
+          "answer": "5/6 < 7/8",
+          "accept": [
+            "<"
+          ],
+          "steps": [
+            "Hauptnenner: 24",
+            "5/6 = 20/24",
+            "7/8 = 21/24",
+            "20/24 < 21/24",
+            "5/6 < 7/8"
+          ],
+          "hint": "6 und 8 passen beide in 24.",
+          "mistake": "Mit 48 rechnen geht auch. 24 ist aber kleiner und leichter.",
+          "check": {
+            "kind": "compare",
+            "a": "5/6",
+            "b": "7/8",
+            "sign": "<"
+          }
+        },
+        {
+          "id": "P11-3",
+          "type": "compare",
+          "points": 1,
+          "prompt": "Vergleiche 18/24 und 9/12. Begründe mit einer Rechnung und setze <, > oder = ein.",
+          "answer": "18/24 = 9/12",
+          "accept": [
+            "="
+          ],
+          "steps": [
+            "18/24 = 3/4   | kürzen mit 6",
+            "9/12 = 3/4   | kürzen mit 3",
+            "3/4 = 3/4",
+            "18/24 = 9/12"
+          ],
+          "hint": "Kürze beide Brüche so weit es geht.",
+          "mistake": "18 > 9 sehen und > setzen. Erst kürzen!",
+          "check": {
+            "kind": "compare",
+            "a": "18/24",
+            "b": "9/12",
+            "sign": "="
+          }
+        },
+        {
+          "id": "P11-4",
+          "type": "compare",
+          "points": 1,
+          "prompt": "Vergleiche −3/5 und −2/3. Begründe mit einer Rechnung und setze <, > oder = ein.",
+          "answer": "−3/5 > −2/3",
+          "accept": [
+            ">"
+          ],
+          "steps": [
+            "Hauptnenner: 15",
+            "−3/5 = −9/15",
+            "−2/3 = −10/15",
+            "−9/15 > −10/15",
+            "−3/5 > −2/3"
+          ],
+          "hint": "Bei Minus ist die Zahl näher an 0 größer.",
+          "mistake": "−9/15 < −10/15 setzen. Bei Minus ist es umgekehrt.",
+          "check": {
+            "kind": "compare",
+            "a": "-3/5",
+            "b": "-2/3",
+            "sign": ">"
+          }
+        },
+        {
+          "id": "P11-5",
+          "type": "compare",
+          "points": 1,
+          "prompt": "Vergleiche −5/6 und −3/4. Begründe mit einer Rechnung und setze <, > oder = ein.",
+          "answer": "−5/6 < −3/4",
+          "accept": [
+            "<"
+          ],
+          "steps": [
+            "Hauptnenner: 12",
+            "−5/6 = −10/12",
+            "−3/4 = −9/12",
+            "−10/12 < −9/12",
+            "−5/6 < −3/4"
+          ],
+          "hint": "Denk an den Zahlenstrahl. Wer liegt weiter links?",
+          "mistake": "Das Minus weglassen. Dann ist das Zeichen falsch herum.",
+          "check": {
+            "kind": "compare",
+            "a": "-5/6",
+            "b": "-3/4",
+            "sign": "<"
+          }
+        }
+      ],
+      "words": [
+        "größer / kleiner",
+        "Hauptnenner",
+        "erweitern",
+        "kürzen",
+        "Vorzeichen",
+        "Zahlenstrahl"
+      ]
+    },
+    {
+      "nr": 12,
+      "group": "puffer",
+      "title": "Gleichungen mit Klammern",
+      "task_ref": "A10c",
+      "points": 3,
+      "why": "3 Punkte extra. Fast wie Schritt 6.",
+      "explain": [
+        "Im Bild: 2 Tüten. In jeder: 1 Paket und 3 Kugeln.",
+        "Das ist 2(x + 3) = 2x + 6.",
+        "Löse zuerst alle Klammern auf. Schreib | T.",
+        "Jedes Glied in der Klammer mal die Zahl davor.",
+        "Steht ein Minus vor der Zahl? Dann drehen sich die Vorzeichen.",
+        "Danach geht es wie in Schritt 6."
+      ],
+      "visual": {
+        "name": "waage",
+        "config": {
+          "left": {
+            "bags": 2,
+            "bag": {
+              "x": 1,
+              "ones": 3
+            },
+            "ones": 0
+          },
+          "right": {
+            "x": 1,
+            "ones": 11
+          }
+        }
+      },
+      "example": {
+        "id": "P12-B",
+        "type": "equation",
+        "prompt": "Löse mit Kommandostrich: 3(2x − 4) = 2(x + 6)",
+        "answer": "L = {6}",
+        "accept": [
+          "6",
+          "x=6",
+          "L={6}"
+        ],
+        "steps": [
+          "3(2x − 4) = 2(x + 6)   | T",
+          "6x − 12 = 2x + 12   | − 2x",
+          "4x − 12 = 12   | + 12",
+          "4x = 24   | : 4",
+          "x = 6",
+          "L = {6}"
+        ],
+        "check": {
+          "kind": "equation",
+          "lhs": "3*(2*x-4)",
+          "rhs": "2*(x+6)",
+          "solution": "6"
+        }
+      },
+      "mistake": "Nur das erste Glied malnehmen: 4(2x − 3) = 8x − 3. Richtig: 8x − 12.",
+      "practice": [
+        {
+          "id": "P12-1",
+          "type": "equation",
+          "points": 3,
+          "prompt": "Löse mit Kommandostrich: 2(3x − 1) = 4(x + 2)",
+          "answer": "L = {5}",
+          "accept": [
+            "5",
+            "x=5",
+            "L={5}"
+          ],
+          "steps": [
+            "2(3x − 1) = 4(x + 2)   | T",
+            "6x − 2 = 4x + 8   | − 4x",
+            "2x − 2 = 8   | + 2",
+            "2x = 10   | : 2",
+            "x = 5",
+            "L = {5}"
+          ],
+          "hint": "Erst beide Klammern auflösen.",
+          "mistake": "2 · (−1) = −1 rechnen. Richtig: −2.",
+          "check": {
+            "kind": "equation",
+            "lhs": "2*(3*x-1)",
+            "rhs": "4*(x+2)",
+            "solution": "5"
+          }
+        },
+        {
+          "id": "P12-2",
+          "type": "equation",
+          "points": 3,
+          "prompt": "Löse mit Kommandostrich: 5(x − 2) = 3(x + 4)",
+          "answer": "L = {11}",
+          "accept": [
+            "11",
+            "x=11",
+            "L={11}"
+          ],
+          "steps": [
+            "5(x − 2) = 3(x + 4)   | T",
+            "5x − 10 = 3x + 12   | − 3x",
+            "2x − 10 = 12   | + 10",
+            "2x = 22   | : 2",
+            "x = 11",
+            "L = {11}"
+          ],
+          "hint": "5 · x und 5 · (−2).",
+          "mistake": "3(x + 4) = 3x + 4 rechnen. Die 4 muss auch mal 3.",
+          "check": {
+            "kind": "equation",
+            "lhs": "5*(x-2)",
+            "rhs": "3*(x+4)",
+            "solution": "11"
+          }
+        },
+        {
+          "id": "P12-3",
+          "type": "equation",
+          "points": 3,
+          "prompt": "Löse mit Kommandostrich: 4(x + 5) = 6(x − 1)",
+          "answer": "L = {13}",
+          "accept": [
+            "13",
+            "x=13",
+            "L={13}"
+          ],
+          "steps": [
+            "4(x + 5) = 6(x − 1)   | T",
+            "4x + 20 = 6x − 6   | − 4x",
+            "20 = 2x − 6   | + 6",
+            "26 = 2x   | : 2",
+            "13 = x",
+            "L = {13}"
+          ],
+          "hint": "Rechts sind mehr x. Nimm links 4x weg.",
+          "mistake": "13 = x falsch lesen. 13 = x heißt dasselbe wie x = 13.",
+          "check": {
+            "kind": "equation",
+            "lhs": "4*(x+5)",
+            "rhs": "6*(x-1)",
+            "solution": "13"
+          }
+        },
+        {
+          "id": "P12-4",
+          "type": "equation",
+          "points": 3,
+          "prompt": "Löse mit Kommandostrich: 3(4x − 1) = 5(2x + 3)",
+          "answer": "L = {9}",
+          "accept": [
+            "9",
+            "x=9",
+            "L={9}"
+          ],
+          "steps": [
+            "3(4x − 1) = 5(2x + 3)   | T",
+            "12x − 3 = 10x + 15   | − 10x",
+            "2x − 3 = 15   | + 3",
+            "2x = 18   | : 2",
+            "x = 9",
+            "L = {9}"
+          ],
+          "hint": "3 · 4x = 12x und 5 · 2x = 10x.",
+          "mistake": "15 − 3 = 12 rechnen. Bei | + 3 wird es 15 + 3 = 18.",
+          "check": {
+            "kind": "equation",
+            "lhs": "3*(4*x-1)",
+            "rhs": "5*(2*x+3)",
+            "solution": "9"
+          }
+        },
+        {
+          "id": "P12-5",
+          "type": "equation",
+          "points": 3,
+          "prompt": "Löse mit Kommandostrich: −2(x − 6) = 3(x − 1)",
+          "answer": "L = {3}",
+          "accept": [
+            "3",
+            "x=3",
+            "L={3}"
+          ],
+          "steps": [
+            "−2(x − 6) = 3(x − 1)   | T",
+            "−2x + 12 = 3x − 3   | − 3x",
+            "−5x + 12 = −3   | − 12",
+            "−5x = −15   | : (−5)",
+            "x = 3",
+            "L = {3}"
+          ],
+          "hint": "(−2) · (−6) = +12.",
+          "mistake": "−2(x − 6) = −2x − 12 rechnen. Minus mal Minus ist plus.",
+          "check": {
+            "kind": "equation",
+            "lhs": "-2*(x-6)",
+            "rhs": "3*(x-1)",
+            "solution": "3"
+          }
+        }
+      ],
+      "words": [
+        "Klammer",
+        "ausmultiplizieren",
+        "Distributivgesetz",
+        "Kommandostrich",
+        "Lösungsmenge",
+        "Vorzeichen"
+      ]
+    },
+    {
+      "nr": 13,
+      "group": "bonus",
+      "title": "Der kleine Gauß",
+      "task_ref": "A6",
+      "points": 6,
+      "why": "Bonus: 6 Punkte. Ein schöner Trick für lange Summen.",
+      "explain": [
+        "Im Bild: die Zahlen 1 bis 10.",
+        "Bilde Paare: die kleinste und die größte Zahl.",
+        "1 + 10 = 11. 2 + 9 = 11. Jedes Paar hat die Summe 11.",
+        "10 Zahlen sind 5 Paare.",
+        "Summe: 5 · 11 = 55.",
+        "Kurz: Anzahl Paare mal Summe eines Paars.",
+        "Umordnen ist erlaubt: Vertauschungsgesetz und Verbindungsgesetz."
+      ],
+      "visual": {
+        "name": "gauss",
+        "config": {
+          "n": 10
+        }
+      },
+      "example": {
+        "id": "P13-B",
+        "type": "calc",
+        "prompt": "Berechne geschickt: 1 + 2 + 3 + … + 100",
+        "answer": "5050",
+        "accept": [
+          "5050"
+        ],
+        "steps": [
+          "Paare: 1 + 100 = 101",
+          "Anzahl Paare: 100 : 2 = 50",
+          "50 · 101 = 50 · (100 + 1)",
+          "= 5000 + 50",
+          "= 5050"
+        ],
+        "check": {
+          "kind": "value",
+          "expr": "1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31+32+33+34+35+36+37+38+39+40+41+42+43+44+45+46+47+48+49+50+51+52+53+54+55+56+57+58+59+60+61+62+63+64+65+66+67+68+69+70+71+72+73+74+75+76+77+78+79+80+81+82+83+84+85+86+87+88+89+90+91+92+93+94+95+96+97+98+99+100",
+          "result": "5050"
+        }
+      },
+      "mistake": "Die Paare falsch zählen. Bei 1 bis 80 sind es 80 : 2 = 40 Paare, nicht 80.",
+      "practice": [
+        {
+          "id": "P13-1",
+          "type": "calc",
+          "points": 2,
+          "prompt": "Berechne geschickt: 1 + 2 + 3 + … + 40",
+          "answer": "820",
+          "accept": [
+            "820"
+          ],
+          "steps": [
+            "Paare: 1 + 40 = 41",
+            "Anzahl Paare: 40 : 2 = 20",
+            "20 · 41 = 20 · (40 + 1)",
+            "= 800 + 20",
+            "= 820"
+          ],
+          "hint": "Erstes Paar: 1 + 40.",
+          "mistake": "40 · 41 rechnen. Es sind nur 20 Paare.",
+          "check": {
+            "kind": "value",
+            "expr": "1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31+32+33+34+35+36+37+38+39+40",
+            "result": "820"
+          }
+        },
+        {
+          "id": "P13-2",
+          "type": "calc",
+          "points": 2,
+          "prompt": "Berechne geschickt: 1 + 2 + 3 + … + 120",
+          "answer": "7260",
+          "accept": [
+            "7260"
+          ],
+          "steps": [
+            "Paare: 1 + 120 = 121",
+            "Anzahl Paare: 120 : 2 = 60",
+            "60 · 121 = 60 · (120 + 1)",
+            "= 7200 + 60",
+            "= 7260"
+          ],
+          "hint": "Jedes Paar hat die Summe 121.",
+          "mistake": "60 · 121 falsch ausrechnen. Nutze 60 · (120 + 1).",
+          "check": {
+            "kind": "value",
+            "expr": "1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31+32+33+34+35+36+37+38+39+40+41+42+43+44+45+46+47+48+49+50+51+52+53+54+55+56+57+58+59+60+61+62+63+64+65+66+67+68+69+70+71+72+73+74+75+76+77+78+79+80+81+82+83+84+85+86+87+88+89+90+91+92+93+94+95+96+97+98+99+100+101+102+103+104+105+106+107+108+109+110+111+112+113+114+115+116+117+118+119+120",
+            "result": "7260"
+          }
+        },
+        {
+          "id": "P13-3",
+          "type": "calc",
+          "points": 2,
+          "prompt": "Berechne geschickt: 1 + 2 + 3 + … + 50",
+          "answer": "1275",
+          "accept": [
+            "1275"
+          ],
+          "steps": [
+            "Paare: 1 + 50 = 51",
+            "Anzahl Paare: 50 : 2 = 25",
+            "25 · 51 = 25 · (50 + 1)",
+            "= 1250 + 25",
+            "= 1275"
+          ],
+          "hint": "50 Zahlen sind 25 Paare.",
+          "mistake": "Mit 50 statt 51 malnehmen. 1 + 50 = 51.",
+          "check": {
+            "kind": "value",
+            "expr": "1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30+31+32+33+34+35+36+37+38+39+40+41+42+43+44+45+46+47+48+49+50",
+            "result": "1275"
+          }
+        },
+        {
+          "id": "P13-4",
+          "type": "fillin",
+          "points": 1,
+          "prompt": "Ergänze: (1 + 300) + (2 + 299) + (3 + □) + … + (150 + □)",
+          "answer": "(3 + 298) und (150 + 151)",
+          "accept": [
+            "298; 151",
+            "298 und 151"
+          ],
+          "steps": [
+            "1 + 300 = 301",
+            "2 + 299 = 301",
+            "3 + 298 = 301",
+            "150 + 151 = 301"
+          ],
+          "hint": "Jedes Paar hat die Summe 301.",
+          "mistake": "150 + 150 schreiben. Jede Zahl kommt nur einmal vor.",
+          "check": {
+            "kind": "value",
+            "expr": "150+151",
+            "result": "301"
+          }
+        },
+        {
+          "id": "P13-5",
+          "type": "calc",
+          "points": 2,
+          "prompt": "Berechne geschickt: 1 + 2 + 3 + … + 30",
+          "answer": "465",
+          "accept": [
+            "465"
+          ],
+          "steps": [
+            "Paare: 1 + 30 = 31",
+            "Anzahl Paare: 30 : 2 = 15",
+            "15 · 31 = 15 · (30 + 1)",
+            "= 450 + 15",
+            "= 465"
+          ],
+          "hint": "1 + 30 = 31. Wie viele Paare?",
+          "mistake": "Die Summe eines Paars mit 30 statt 31 rechnen.",
+          "check": {
+            "kind": "value",
+            "expr": "1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26+27+28+29+30",
+            "result": "465"
+          }
+        }
+      ],
+      "words": [
+        "Summe",
+        "Produkt",
+        "Rechengesetze",
+        "Vertauschungsgesetz",
+        "Verbindungsgesetz",
+        "Distributivgesetz"
+      ]
+    },
+    {
+      "nr": 14,
+      "group": "bonus",
+      "title": "Gleichungen mit binomischen Formeln",
+      "task_ref": "A10e–f",
+      "points": 6,
+      "why": "Bonus: 6 Punkte. Schritt 8 und Schritt 6 zusammen.",
+      "explain": [
+        "Im Bild: (x + 2)² = x² + 4x + 4.",
+        "Steht ein Quadrat in der Gleichung? Erst die binomische Formel.",
+        "Schreib dahinter | T. Das heißt: nur umformen.",
+        "Minus vor der Klammer: alle Vorzeichen drehen.",
+        "Meist steht x² auf beiden Seiten. Rechne | − x².",
+        "Danach geht es wie in Schritt 6."
+      ],
+      "visual": {
+        "name": "flaeche",
+        "config": {
+          "mode": "(a+b)²",
+          "a": "x",
+          "b": "2"
+        }
+      },
+      "example": {
+        "id": "P14-B",
+        "type": "equation",
+        "prompt": "Löse mit Kommandostrich: (x − 3)² = (x + 1)² − 32",
+        "answer": "L = {5}",
+        "accept": [
+          "5",
+          "x=5",
+          "L={5}"
+        ],
+        "steps": [
+          "(x − 3)² = (x + 1)² − 32   | T",
+          "x² − 6x + 9 = x² + 2x + 1 − 32   | T",
+          "x² − 6x + 9 = x² + 2x − 31   | − x²",
+          "−6x + 9 = 2x − 31   | − 2x",
+          "−8x + 9 = −31   | − 9",
+          "−8x = −40   | : (−8)",
+          "x = 5",
+          "L = {5}"
+        ],
+        "check": {
+          "kind": "equation",
+          "lhs": "(x-3)**2",
+          "rhs": "(x+1)**2-32",
+          "solution": "5"
+        }
+      },
+      "mistake": "Minus vor der Klammer vergessen: − (x² − 4x + 4) wird − x² + 4x − 4.",
+      "practice": [
+        {
+          "id": "P14-1",
+          "type": "equation",
+          "points": 3,
+          "prompt": "Löse mit Kommandostrich: (x + 5)² = (x − 1)² + 48",
+          "answer": "L = {2}",
+          "accept": [
+            "2",
+            "x=2",
+            "L={2}"
+          ],
+          "steps": [
+            "(x + 5)² = (x − 1)² + 48   | T",
+            "x² + 10x + 25 = x² − 2x + 1 + 48   | T",
+            "x² + 10x + 25 = x² − 2x + 49   | − x²",
+            "10x + 25 = −2x + 49   | + 2x",
+            "12x + 25 = 49   | − 25",
+            "12x = 24   | : 12",
+            "x = 2",
+            "L = {2}"
+          ],
+          "hint": "Links 1. Formel, rechts 2. Formel.",
+          "mistake": "Das Mittelglied 10x vergessen.",
+          "check": {
+            "kind": "equation",
+            "lhs": "(x+5)**2",
+            "rhs": "(x-1)**2+48",
+            "solution": "2"
+          }
+        },
+        {
+          "id": "P14-2",
+          "type": "equation",
+          "points": 3,
+          "prompt": "Löse mit Kommandostrich: (x − 2)² = (x + 4)² − 60",
+          "answer": "L = {4}",
+          "accept": [
+            "4",
+            "x=4",
+            "L={4}"
+          ],
+          "steps": [
+            "(x − 2)² = (x + 4)² − 60   | T",
+            "x² − 4x + 4 = x² + 8x + 16 − 60   | T",
+            "x² − 4x + 4 = x² + 8x − 44   | − x²",
+            "−4x + 4 = 8x − 44   | − 8x",
+            "−12x + 4 = −44   | − 4",
+            "−12x = −48   | : (−12)",
+            "x = 4",
+            "L = {4}"
+          ],
+          "hint": "16 − 60 = −44.",
+          "mistake": "x² nur links wegnehmen. Es muss auf beiden Seiten weg.",
+          "check": {
+            "kind": "equation",
+            "lhs": "(x-2)**2",
+            "rhs": "(x+4)**2-60",
+            "solution": "4"
+          }
+        },
+        {
+          "id": "P14-3",
+          "type": "equation",
+          "points": 3,
+          "prompt": "Löse mit Kommandostrich: (x + 3)(x − 3) − (x − 2)² = 11",
+          "answer": "L = {6}",
+          "accept": [
+            "6",
+            "x=6",
+            "L={6}"
+          ],
+          "steps": [
+            "(x + 3)(x − 3) − (x − 2)² = 11   | T",
+            "x² − 9 − (x² − 4x + 4) = 11   | T",
+            "x² − 9 − x² + 4x − 4 = 11   | T",
+            "4x − 13 = 11   | + 13",
+            "4x = 24   | : 4",
+            "x = 6",
+            "L = {6}"
+          ],
+          "hint": "Setz das Ergebnis von (x − 2)² in Klammern.",
+          "mistake": "Die Klammer weglassen: − x² − 4x + 4. Richtig: − x² + 4x − 4.",
+          "check": {
+            "kind": "equation",
+            "lhs": "(x+3)*(x-3)-(x-2)**2",
+            "rhs": "11",
+            "solution": "6"
+          }
+        },
+        {
+          "id": "P14-4",
+          "type": "equation",
+          "points": 3,
+          "prompt": "Löse mit Kommandostrich: (2x + 3)(2x − 3) − (2x − 1)² = 6",
+          "answer": "L = {4}",
+          "accept": [
+            "4",
+            "x=4",
+            "L={4}"
+          ],
+          "steps": [
+            "(2x + 3)(2x − 3) − (2x − 1)² = 6   | T",
+            "4x² − 9 − (4x² − 4x + 1) = 6   | T",
+            "4x² − 9 − 4x² + 4x − 1 = 6   | T",
+            "4x − 10 = 6   | + 10",
+            "4x = 16   | : 4",
+            "x = 4",
+            "L = {4}"
+          ],
+          "hint": "(2x)² = 4x².",
+          "mistake": "(2x − 1)² = 4x² − 1 rechnen. Das Mittelglied − 4x fehlt.",
+          "check": {
+            "kind": "equation",
+            "lhs": "(2*x+3)*(2*x-3)-(2*x-1)**2",
+            "rhs": "6",
+            "solution": "4"
+          }
+        },
+        {
+          "id": "P14-5",
+          "type": "equation",
+          "points": 3,
+          "prompt": "Löse mit Kommandostrich: (x + 6)² − (x + 2)² = 48",
+          "answer": "L = {2}",
+          "accept": [
+            "2",
+            "x=2",
+            "L={2}"
+          ],
+          "steps": [
+            "(x + 6)² − (x + 2)² = 48   | T",
+            "x² + 12x + 36 − (x² + 4x + 4) = 48   | T",
+            "x² + 12x + 36 − x² − 4x − 4 = 48   | T",
+            "8x + 32 = 48   | − 32",
+            "8x = 16   | : 8",
+            "x = 2",
+            "L = {2}"
+          ],
+          "hint": "Beide Klammern mit der 1. Formel.",
+          "mistake": "+ 4x statt − 4x schreiben. Das Minus vor der Klammer dreht alles.",
+          "check": {
+            "kind": "equation",
+            "lhs": "(x+6)**2-(x+2)**2",
+            "rhs": "48",
+            "solution": "2"
+          }
+        }
+      ],
+      "words": [
+        "binomische Formel",
+        "Gleichung",
+        "Kommandostrich",
+        "Klammer",
+        "Vorzeichen",
+        "Lösungsmenge"
+      ]
+    },
+    {
+      "nr": 15,
+      "group": "bonus",
+      "title": "Brüche in Sachaufgaben",
+      "task_ref": "A12b–d",
+      "points": 5,
+      "why": "Bonus: 5 Punkte. Bruchrechnung mit einer kleinen Geschichte.",
+      "explain": [
+        "Im Bild: 5/12 und 3/4 von einem Blech.",
+        "Lies genau: Was ist gegeben? Was ist gesucht?",
+        "„Zusammen“ heißt plus. „Übrig“ heißt minus.",
+        "Ein ganzes Blech ist 1. Drei Bleche sind 3 = 18/6.",
+        "„Von“ und „pro Blech“ heißen mal.",
+        "Schreib immer einen Antwortsatz."
+      ],
+      "visual": {
+        "name": "bruchstreifen",
+        "config": {
+          "mode": "hauptnenner",
+          "a": "5/12",
+          "b": "3/4"
+        }
+      },
+      "example": {
+        "id": "P15-B",
+        "type": "calc",
+        "prompt": "Tom isst 1/3 einer Pizza. Mia isst 3/4 einer Pizza. Wie viele Pizzen essen beide zusammen? Gib eine gemischte Zahl an.",
+        "answer": "1 1/12 Pizzen",
+        "accept": [
+          "1 1/12",
+          "13/12"
+        ],
+        "steps": [
+          "1/3 + 3/4 = 4/12 + 9/12",
+          "= 13/12",
+          "= 1 1/12",
+          "Antwort: Beide essen zusammen 1 1/12 Pizzen."
+        ],
+        "check": {
+          "kind": "value",
+          "expr": "1/3+3/4",
+          "result": "1 1/12"
+        }
+      },
+      "mistake": "Nur die Ganzen abziehen: 3 − 1 1/6 = 2. Das 1/6 fehlt dann.",
+      "practice": [
+        {
+          "id": "P15-1",
+          "type": "calc",
+          "points": 2,
+          "prompt": "Lisa isst 2/3 eines Kuchens. Tim isst 5/6 eines Kuchens. Wie viele Kuchen essen beide zusammen? Gib eine gemischte Zahl an.",
+          "answer": "1 1/2 Kuchen",
+          "accept": [
+            "1 1/2",
+            "3/2",
+            "1,5"
+          ],
+          "steps": [
+            "2/3 + 5/6 = 4/6 + 5/6",
+            "= 9/6",
+            "= 3/2",
+            "= 1 1/2",
+            "Antwort: Beide essen zusammen 1 1/2 Kuchen."
+          ],
+          "hint": "Zusammen heißt plus. Hauptnenner: 6.",
+          "mistake": "9/6 nicht kürzen. 9/6 = 3/2.",
+          "check": {
+            "kind": "value",
+            "expr": "2/3+5/6",
+            "result": "1 1/2"
+          }
+        },
+        {
+          "id": "P15-2",
+          "type": "calc",
+          "points": 2,
+          "prompt": "Es gibt 4 Kuchen. Lisa und Tim essen zusammen 1 1/2 Kuchen. Wie viele Kuchen bleiben übrig?",
+          "answer": "2 1/2 Kuchen",
+          "accept": [
+            "2 1/2",
+            "5/2",
+            "2,5"
+          ],
+          "steps": [
+            "4 − 1 1/2 = 8/2 − 3/2",
+            "= 5/2",
+            "= 2 1/2",
+            "Antwort: 2 1/2 Kuchen bleiben übrig."
+          ],
+          "hint": "Übrig heißt minus. Schreib 4 als 8/2.",
+          "mistake": "4 − 1 1/2 = 3 1/2 rechnen. Das 1/2 muss auch weg.",
+          "check": {
+            "kind": "value",
+            "expr": "4-(2/3+5/6)",
+            "result": "2 1/2"
+          }
+        },
+        {
+          "id": "P15-3",
+          "type": "calc",
+          "points": 1,
+          "prompt": "Jeder Kuchen hat 8 Stücke. 2 1/2 Kuchen bleiben übrig. Wie viele Stücke sind das?",
+          "answer": "20 Stücke",
+          "accept": [
+            "20"
+          ],
+          "steps": [
+            "2 1/2 · 8 = 5/2 · 8",
+            "= 40/2",
+            "= 20",
+            "Antwort: Es bleiben 20 Stücke übrig."
+          ],
+          "hint": "Pro Kuchen heißt mal.",
+          "mistake": "Nur 2 · 8 = 16 rechnen. Der halbe Kuchen fehlt.",
+          "check": {
+            "kind": "value",
+            "expr": "(4-(2/3+5/6))*8",
+            "result": "20"
+          }
+        },
+        {
+          "id": "P15-4",
+          "type": "calc",
+          "points": 2,
+          "prompt": "Eine Klasse bestellt Pizza. 5/8 sind Salami, 1/6 ist Käse. Der Rest ist Gemüse. Welcher Anteil ist Gemüse?",
+          "answer": "5/24",
+          "accept": [
+            "5/24"
+          ],
+          "steps": [
+            "Alles zusammen ist 1 = 24/24.",
+            "1 − 5/8 − 1/6 = 24/24 − 15/24 − 4/24",
+            "= 5/24",
+            "Antwort: 5/24 der Pizza sind Gemüse."
+          ],
+          "hint": "Das Ganze ist 1. Zieh beide Teile ab.",
+          "mistake": "5/8 + 1/6 ausrechnen und aufhören. Gefragt ist der Rest.",
+          "check": {
+            "kind": "value",
+            "expr": "1-5/8-1/6",
+            "result": "5/24"
+          }
+        },
+        {
+          "id": "P15-5",
+          "type": "calc",
+          "points": 2,
+          "prompt": "Der Schulweg ist 3 1/2 km lang. Ali ist schon 2/5 davon gelaufen. Wie viele km sind das?",
+          "answer": "1 2/5 km",
+          "accept": [
+            "1 2/5",
+            "7/5",
+            "1,4"
+          ],
+          "steps": [
+            "2/5 von 3 1/2 km = 2/5 · 3 1/2 km",
+            "3 1/2 = 7/2",
+            "2/5 · 7/2 = 14/10",
+            "= 7/5",
+            "= 1 2/5",
+            "Antwort: Ali ist schon 1 2/5 km gelaufen."
+          ],
+          "hint": "„von“ heißt mal. Erst 3 1/2 als Bruch schreiben.",
+          "mistake": "2/5 · 3 rechnen und das 1/2 vergessen.",
+          "check": {
+            "kind": "value",
+            "expr": "2/5*(3+1/2)",
+            "result": "1 2/5"
+          }
+        }
+      ],
+      "words": [
+        "Anteil",
+        "von",
+        "gemischte Zahl",
+        "Hauptnenner",
+        "gegeben",
+        "gesucht",
+        "Antwortsatz"
+      ]
+    },
+    {
+      "nr": 16,
+      "group": "bonus",
+      "title": "Terme aufstellen",
+      "task_ref": "A12g",
+      "points": 2,
+      "why": "Bonus: 2 Punkte. Aus Wörtern wird ein Term.",
+      "explain": [
+        "1 Becher Kakao kostet 2,50 €. x Becher kosten 2,50x €.",
+        "1 Herz kostet 4 €. y Herzen kosten 4y €.",
+        "Alles zusammen: 2,50x + 4y.",
+        "Dann einsetzen: x = 6 und y = 3.",
+        "„Differenz aus x und 8“ heißt x − 8.",
+        "„Vervierfache die Differenz“ heißt 4 · (x − 8). Die Klammer ist wichtig."
+      ],
+      "visual": null,
+      "example": {
+        "id": "P16-B",
+        "type": "term",
+        "prompt": "Ein Kinoticket kostet 9 €. Ein Popcorn kostet 4,50 €. Stelle einen Term für x Tickets und y Popcorn auf. Berechne damit den Preis für 3 Tickets und 2 Popcorn.",
+        "answer": "Term: 9x + 4,50y. Preis: 36 €.",
+        "accept": [
+          "36",
+          "36 €"
+        ],
+        "steps": [
+          "x Tickets kosten 9x €. y Popcorn kosten 4,50y €.",
+          "Term: 9x + 4,50y",
+          "x = 3 und y = 2 einsetzen:",
+          "9 · 3 + 4,50 · 2 = 27 + 9",
+          "= 36",
+          "Antwort: 3 Tickets und 2 Popcorn kosten 36 €."
+        ],
+        "check": {
+          "kind": "value",
+          "expr": "9*3+4.5*2",
+          "result": "36"
+        }
+      },
+      "mistake": "Die Klammer vergessen. 4x − 8 ist falsch. Richtig: 4(x − 8).",
+      "practice": [
+        {
+          "id": "P16-1",
+          "type": "term",
+          "points": 2,
+          "prompt": "Eine Kugel Eis kostet 1,50 €. Ein Saft kostet 2 €. Stelle einen Term für x Kugeln und y Säfte auf. Berechne damit den Preis für 4 Kugeln und 3 Säfte. Tippe nur den Preis ein.",
+          "placeholder": "z. B. 9 €",
+          "answer": "Term: 1,50x + 2y. Preis: 12 €.",
+          "accept": [
+            "12",
+            "12 €"
+          ],
+          "steps": [
+            "x Kugeln kosten 1,50x €. y Säfte kosten 2y €.",
+            "Term: 1,50x + 2y",
+            "x = 4 und y = 3 einsetzen:",
+            "1,50 · 4 + 2 · 3 = 6 + 6",
+            "= 12",
+            "Antwort: 4 Kugeln und 3 Säfte kosten 12 €."
+          ],
+          "hint": "Preis mal Anzahl. Dann beides addieren.",
+          "mistake": "x und y vertauschen. x gehört zu den Kugeln.",
+          "check": {
+            "kind": "value",
+            "expr": "1.5*4+2*3",
+            "result": "12"
+          }
+        },
+        {
+          "id": "P16-2",
+          "type": "term",
+          "points": 2,
+          "prompt": "Im Schwimmbad kostet ein Kind 3 € und ein Erwachsener 5 €. Stelle einen Term für x Kinder und y Erwachsene auf. Berechne damit den Preis für 4 Kinder und 2 Erwachsene. Tippe nur den Preis ein.",
+          "placeholder": "z. B. 9 €",
+          "answer": "Term: 3x + 5y. Preis: 22 €.",
+          "accept": [
+            "22",
+            "22 €"
+          ],
+          "steps": [
+            "x Kinder kosten 3x €. y Erwachsene kosten 5y €.",
+            "Term: 3x + 5y",
+            "x = 4 und y = 2 einsetzen:",
+            "3 · 4 + 5 · 2 = 12 + 10",
+            "= 22",
+            "Antwort: 4 Kinder und 2 Erwachsene kosten 22 €."
+          ],
+          "hint": "Erst den Term. Dann die Zahlen einsetzen.",
+          "mistake": "Nur das Ergebnis schreiben. Der Term bringt auch Punkte.",
+          "check": {
+            "kind": "value",
+            "expr": "3*4+5*2",
+            "result": "22"
+          }
+        },
+        {
+          "id": "P16-3",
+          "type": "term",
+          "points": 1,
+          "prompt": "Schreibe als Term: das Dreifache einer Zahl x, vermehrt um 7.",
+          "answer": "3x + 7",
+          "accept": [
+            "3x+7",
+            "7+3x"
+          ],
+          "steps": [
+            "Das Dreifache von x: 3x",
+            "vermehrt um 7: + 7",
+            "Term: 3x + 7"
+          ],
+          "hint": "Dreifach heißt mal 3. Vermehrt heißt plus.",
+          "mistake": "3(x + 7) schreiben. Nur x wird verdreifacht.",
+          "check": {
+            "kind": "identity",
+            "left": "3*x+7",
+            "right": "7+3*x"
+          }
+        },
+        {
+          "id": "P16-4",
+          "type": "term",
+          "points": 1,
+          "prompt": "Schreibe als Term: Vervierfache die Differenz aus einer Zahl x und 8.",
+          "answer": "4(x − 8)",
+          "accept": [
+            "4(x-8)",
+            "4*(x-8)",
+            "4x-32"
+          ],
+          "steps": [
+            "Differenz aus x und 8: x − 8",
+            "vervierfachen heißt mal 4: 4(x − 8)",
+            "4(x − 8) = 4x − 32"
+          ],
+          "hint": "Die ganze Differenz wird vervierfacht. Setz eine Klammer.",
+          "mistake": "4x − 8 schreiben. Dann wird nur x vervierfacht.",
+          "check": {
+            "kind": "identity",
+            "left": "4*(x-8)",
+            "right": "4*x-32"
+          }
+        },
+        {
+          "id": "P16-5",
+          "type": "equation",
+          "points": 3,
+          "prompt": "Rätsel: Verdopple die Summe aus einer Zahl und 5. Du erhältst 26. Wie heißt die Zahl? Stelle eine Gleichung auf und löse sie mit Kommandostrich.",
+          "answer": "L = {8}. Die Zahl ist 8.",
+          "accept": [
+            "8",
+            "x=8",
+            "L={8}"
+          ],
+          "steps": [
+            "x: die gesuchte Zahl",
+            "2(x + 5) = 26   | T",
+            "2x + 10 = 26   | − 10",
+            "2x = 16   | : 2",
+            "x = 8",
+            "L = {8}",
+            "Probe:",
+            "2 · (8 + 5) = 26 wahr",
+            "Antwort: Die Zahl ist 8."
+          ],
+          "hint": "Summe aus x und 5: x + 5. Verdoppeln: 2(x + 5).",
+          "mistake": "2x + 5 = 26 schreiben. Die Klammer fehlt.",
+          "check": {
+            "kind": "equation",
+            "lhs": "2*(x+5)",
+            "rhs": "26",
+            "solution": "8"
+          }
+        }
+      ],
+      "words": [
+        "Term",
+        "Variable",
+        "einsetzen",
+        "Summe",
+        "Differenz",
+        "verdoppeln",
+        "vervierfachen",
+        "Antwortsatz"
+      ]
+    }
+  ]
+}
