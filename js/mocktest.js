@@ -11,7 +11,13 @@
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(ST)); } catch (e) { /* private mode */ } };
   const NAMES = { 1: "sehr gut", 2: "gut", 3: "befriedigend", 4: "ausreichend", 5: "mangelhaft", 6: "ungenügend" };
   const data = () => window.DATA || {};
-  const tests = () => (data().probetest && data().probetest.tests) || [];
+  // short mock tests A/B, then the teacher's Übungs-Klassenarbeit and the full generated papers (90 min, 100 P.)
+  const tests = () => {
+    const d = data(), ua = d.uebungsarbeit;
+    return [...((d.probetest && d.probetest.tests) || []),
+      ...(ua ? [{ ...ua, id: "UA", title: "Übungsarbeit vom Lehrer", minutes: 90 }] : []),
+      ...((d.varianten && d.varianten.tests) || [])];
+  };
 
   // 52.5 -> "52,5"
   const num = n => String(Math.round(n * 10) / 10).replace(".", ",");
@@ -29,7 +35,7 @@
     return out;
   }
   // "PA5a" -> "a)", "A1d1" -> "d1)", "PA6" -> ""
-  const letter = id => { const s = String(id).replace(/^(?:P[AB]\d+|A\d+|Z)/, ""); return s ? s + ")" : ""; };
+  const letter = id => { const s = String(id).replace(/^(?:P[AB]\d+|V\d+(?:A\d+|Z)|A\d+|Z)/, ""); return s ? s + ")" : ""; };
   const allItems = t => t.aufgaben.flatMap(a => a.items);
   const keyTable = (key, hit) => `<table class="nk"><thead><tr><th>Note</th><th>ab Punkten</th></tr></thead><tbody>${
     key.map(r => `<tr${r.note === hit ? ' class="hit"' : ""}><td><b>${r.note}</b> ${NAMES[r.note] || ""}</td><td>${num(r.ab)}</td></tr>`).join("")}</tbody></table>`;
@@ -69,11 +75,29 @@
       ${window.UI.credit()}
       <p>So übst du den echten Test.</p>
       <ol class="mt-how"><li>Rechne auf Papier.</li><li>Schreib jeden Schritt auf.</li><li>Dann prüfe hier und gib dir Punkte.</li></ol>
+      <section class="card mt-tipps" id="tipps">
+        <h2>Tipps für den Test</h2>
+        <ol>
+          <li>Lies jede Aufgabe zweimal. Unterstreiche das Verb: berechne, löse, vereinfache …</li>
+          <li>Schreib jeden Schritt auf. Ohne Rechenweg gibt es 0 Punkte.</li>
+          <li>Lass keine Aufgabe leer. Schreib den ersten Schritt auf.</li>
+          <li>Du kommst nicht weiter? Mal einen Stern daneben. Mach später weiter.</li>
+          <li>Am Ende prüfen: Probe, gekürzt, L = {…}, Antwortsatz.</li>
+          <li>Geh nicht früher. Nutze die Zeit zum Prüfen.</li>
+          <li>Frag vorher: Darf ich ein Wörterbuch benutzen?</li>
+        </ol>
+      </section>
       <p class="lab">Uhr:</p>
       <div class="langs" role="group" aria-label="Uhr">
-        <button data-timer="1" aria-pressed="${!ST.noTimer}">Mit Uhr: ${(tests()[0] || {}).minutes || 45} min</button>
+        <button data-timer="1" aria-pressed="${!ST.noTimer}">Mit Uhr</button>
         <button data-timer="0" aria-pressed="${!!ST.noTimer}">Ohne Uhr</button></div>
-      ${tests().map(card).join("")}
+      <h2>Kurz: 45 Minuten</h2>
+      <p class="group-note">Fang hier an. Erst Probetest A, dann B.</p>
+      ${tests().filter(t => t.minutes <= 45).map(card).join("")}
+      <h2>Lang: 90 Minuten</h2>
+      <p class="group-note">Länger und schwerer als der echte Test. Gut, wenn dein Weg fertig ist.</p>
+      <p class="group-note">Übungsarbeit 1 und 2 sind nicht bei „Mehr üben“. Schreib sie wie den echten Test, mit Uhr.</p>
+      ${tests().filter(t => t.minutes > 45).map(card).join("")}
       <a class="btn wide" href="#/loesungen">Lösungen der Übungs-Klassenarbeit</a>`;
     el.querySelectorAll("[data-timer]").forEach(b => b.addEventListener("click", () => {
       ST.noTimer = b.dataset.timer === "0"; save();

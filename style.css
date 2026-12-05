@@ -245,6 +245,8 @@ input.search { width: 100%; min-height: 48px; font-size: 17px; padding: 8px 14px
 /* mock test + Lösungen */
 .row.stack { flex-direction: column; margin-bottom: 18px; }
 .mt-how { padding-left: 22px; margin: 0 0 12px; }
+.mt-tipps ol { padding-left: 22px; margin: 0; }
+.mt-tipps li { margin-bottom: 8px; overflow-wrap: anywhere; }
 .mt-state { color: var(--forest); font-weight: 600; }
 .mt-bar { position: sticky; top: 0; z-index: 4; margin: 0 -16px 12px; padding: 10px 16px; background: var(--ink); color: var(--card); font-size: 18px; font-weight: 600; text-align: center; }
 .mt-bar.over { background: var(--brick); }

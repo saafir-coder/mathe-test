@@ -142,7 +142,7 @@
       <p class="group-note">Für mehr Punkte. Etwas schwerer.</p>
       <ol class="steps">${group("bonus")}</ol>
       ${typeof window.Pages.test === "function" ? `<h2>Probetest</h2>
-      <p class="group-note">Übe den ganzen Test. 45 Minuten, 60 Punkte.</p>
+      <p class="group-note">Übe den ganzen Test. Kurz: 45 Minuten. Lang: 90 Minuten.</p>
       <div class="row stack"><a class="btn" href="#/test">Zum Probetest</a><a class="btn" href="#/loesungen">Lösungen der Übungs-Klassenarbeit</a></div>` : ""}
       ${tools.length ? `<h2>Werkzeuge</h2><p class="group-note">Probiere frei aus.</p>
       <div class="words">${tools.map(k => `<a class="btn" href="#/werkzeug/${k}">${esc(TOOLS[k])}</a>`).join("")}</div>` : ""}`);
@@ -154,6 +154,7 @@
     if (!st) return notFound();
     const label = st.group === "pfad" ? `Schritt ${st.nr} von 10` : st.group === "puffer" ? "Extra-Schritt" : "Bonus-Schritt";
     const ex = st.example || {};
+    const drill = drillItems(st);
     h(`<a class="back" href="#/">← Zurück zum Weg</a>
       <p class="eyebrow">${label}</p>
       <h1>${esc(st.title)}</h1>
@@ -177,7 +178,14 @@
         <h2>Üben</h2>
         <p class="count" id="count"></p>
         <div id="item"></div>
-      </section>`);
+      </section>
+      ${drill.length ? `<section class="card" id="d-practice">
+        <h2>Mehr üben</h2>
+        <p>Die gleiche Aufgabe wie im Test. Nur die Zahlen sind neu. Sie kommen aus Übungsarbeit 3 bis 10.</p>
+        <p class="count" id="d-count"></p>
+        <button class="btn wide" id="d-start">Neue Aufgabe zeigen</button>
+        <div id="d-item"></div>
+      </section>` : ""}`);
 
     if (st.visual && mountVisual(document.getElementById("visual"), st.visual.name, st.visual.config)) document.getElementById("pic").hidden = false;
 
@@ -193,7 +201,48 @@
     exBtn.addEventListener("click", revealLine);
     revealLine();
 
-    practice(st);
+    const p = prog(st.nr);
+    practice({
+      items: st.practice || [], right: p.right,
+      label: (it, i, n) => `Aufgabe ${i + 1} von ${n}`,
+      count: () => updateCount(st),
+      onRight: () => { if (p.right.length >= NEED && !p.done) { p.done = true; stat(`schritt-fertig/${st.nr}`); } },
+    });
+    if (drill.length) {
+      p.extra = p.extra || [];
+      const dCount = () => { document.getElementById("d-count").textContent = `Richtig: ${p.extra.length} von ${drill.length}`; };
+      dCount();
+      document.getElementById("d-start").addEventListener("click", ev => {
+        ev.currentTarget.hidden = true;
+        practice({
+          pre: "d-", items: drill, right: p.extra, count: dCount,
+          label: (it, i, n) => `${esc(it.src)} · ${i + 1} von ${n}`,
+          // "Stelle eine Gleichung auf", definitions …: no typed answer, so paper + Rechenweg
+          kind: it => (!it.accept && !it.choices ? "self" : MI.kindOf(it)),
+        });
+      });
+    }
+  }
+
+  // ---------- "Mehr üben": the step's task from the generated Übungsarbeiten, new numbers ----------
+  // Übungsarbeit 1 and 2 stay out, so they are still fresh for a full test with the clock.
+  const DRILL_SKIP = ["V1", "V2"];
+  function drillItems(st) {
+    const m = String(st.task_ref || "").match(/^A(\d+)(?:([a-z])(?:[–-]([a-z]))?)?$/);
+    if (!m) return [];
+    const nr = Number(m[1]), from = m[2] || "a", to = m[3] || m[2] || "z";
+    const out = [];
+    ((D.varianten && D.varianten.tests) || []).filter(t => !DRILL_SKIP.includes(t.id)).forEach(t => {
+      t.aufgaben.filter(a => a.nr === nr).forEach(a => a.items.forEach(it => {
+        const part = it.id.slice(`${t.id}A${nr}`.length); // "c", "d1", "a4"
+        if (!part || part[0] < from || part[0] > to) return;
+        // an instruction that starts with "a)" belongs to part a only (Gauß)
+        let instr = a.instruction || "";
+        if (/^a\)/.test(instr)) instr = part[0] === "a" ? instr.replace(/^a\)\s*/, "") : "";
+        out.push({ ...it, waage: it.waage || a.waage, instruction: instr, src: `${t.title} · Aufgabe ${nr}${part}` });
+      }));
+    });
+    return out;
   }
 
   function updateCount(st) {
@@ -204,24 +253,29 @@
     const slot = document.getElementById("done-slot");
     if (p.done && !slot.innerHTML) {
       const next = STEPS.find(s => s.nr > st.nr && !prog(s.nr).done);
+      const drill = document.getElementById("d-practice");
       slot.innerHTML = `<div class="done-box" id="done-box" role="status"><h2>Schritt fertig ✓</h2>
         <p>Super! Das ist gespeichert.</p>
-        <div class="row">${next ? `<a class="btn primary" href="#/schritt/${next.nr}">Weiter: Schritt ${next.nr}</a>` : ""}<a class="btn" href="#/">Zum Weg</a></div></div>`;
+        <div class="row">${next ? `<a class="btn primary" href="#/schritt/${next.nr}">Weiter: Schritt ${next.nr}</a>` : ""}<a class="btn" href="#/">Zum Weg</a>${drill ? `<button class="btn" id="to-drill">Mehr üben</button>` : ""}</div></div>`;
+      if (drill) document.getElementById("to-drill").addEventListener("click", () => drill.scrollIntoView({ block: "start" }));
     }
   }
 
-  function practice(st) {
-    const items = st.practice || [];
-    const p = prog(st.nr);
-    let idx = items.findIndex(it => !p.right.includes(it.id));
+  // One practice box. Used twice on a step page: the step's own items (ids "item", "answer" …)
+  // and "Mehr üben" (same ids with the prefix "d-"). o.right is the saved list of right item ids.
+  function practice(o) {
+    const pre = o.pre || "";
+    const $ = s => document.getElementById(pre + s);
+    const items = o.items, right = o.right;
+    let idx = items.findIndex(it => !right.includes(it.id));
     if (idx < 0) idx = 0;
-    updateCount(st);
+    o.count();
     showItem();
 
     function showItem() {
       const it = items[idx];
-      const box = document.getElementById("item");
-      const kind = MI.kindOf(it);
+      const box = $("item");
+      const kind = o.kind ? o.kind(it) : MI.kindOf(it);
       let input = "";
       if (kind === "choice") {
         input = `<div class="choices">${it.choices.map(c => `<button class="choice" data-choice="${esc(c)}">${math(c)}</button>`).join("")}</div>`;
@@ -232,28 +286,29 @@
       } else {
         const ph = it.placeholder || { number: "z. B. 3/4 oder 1 1/2", equation: "z. B. x = 3", term: "z. B. 3x + 2" }[kind];
         const keys = { number: ["/", "−", ","], equation: ["x", "=", "−", "/"], term: ["x", "²", "(", ")", "−"] }[kind];
-        input = `<label class="lab" for="answer">Deine Antwort</label>
-          <input class="answer" id="answer" type="text" inputmode="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="${ph}">
+        input = `<label class="lab" for="${pre}answer">Deine Antwort</label>
+          <input class="answer" id="${pre}answer" type="text" inputmode="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="${ph}">
           <div class="keys">${keys.map(k => `<button class="key" data-key="${k}" aria-label="${k} einfügen">${k}</button>`).join("")}</div>
-          <button class="btn primary wide" id="check">Prüfen</button>`;
+          <button class="btn primary wide check" id="${pre}check">Prüfen</button>`;
       }
-      box.innerHTML = `<p class="item-nr">Aufgabe ${idx + 1} von ${items.length}${p.right.includes(it.id) ? " · schon richtig ✓" : ""}</p>
+      box.innerHTML = `<p class="item-nr">${o.label(it, idx, items.length)}${right.includes(it.id) ? " · schon richtig ✓" : ""}</p>
+        ${it.instruction ? `<p class="prompt">${math(it.instruction)}</p>` : ""}
         <p class="prompt">${math(it.prompt)}</p>
-        <div class="visual" id="item-visual" hidden></div>
+        <div class="visual" id="${pre}item-visual" hidden></div>
         ${input}
-        <div id="feedback" role="status" aria-live="polite"></div>
-        <div id="after" ${kind === "self" ? "" : "hidden"}>
-          <div class="row"><button class="btn" id="reveal">Rechenweg zeigen</button><button class="btn" id="next">Nächste Aufgabe →</button></div>
-          <div class="lines" id="way" hidden></div>
+        <div id="${pre}feedback" role="status" aria-live="polite"></div>
+        <div id="${pre}after" ${kind === "self" ? "" : "hidden"}>
+          <div class="row"><button class="btn" id="${pre}reveal">Rechenweg zeigen</button><button class="btn" id="${pre}next">Nächste Aufgabe →</button></div>
+          <div class="lines" id="${pre}way" hidden></div>
         </div>`;
       // picture for this item (waage, zahlenstrahl, raster …) once the visual exists
       for (const k of ["waage", "zahlenstrahl", "raster", "bruchstreifen", "flaeche", "gauss"]) {
-        if (it[k] && mountVisual(document.getElementById("item-visual"), k, it[k])) { document.getElementById("item-visual").hidden = false; break; }
+        if (it[k] && mountVisual($("item-visual"), k, it[k])) { $("item-visual").hidden = false; break; }
       }
 
-      const fb = document.getElementById("feedback");
-      const after = document.getElementById("after");
-      const field = document.getElementById("answer");
+      const fb = $("feedback");
+      const after = $("after");
+      const field = $("answer");
 
       function judge(value, btn) {
         const r = MI.check(it, value);
@@ -262,13 +317,13 @@
         if (r.ok) {
           fb.innerHTML = `<div class="fb right"><b>Richtig!</b><p class="tip">Hast du jeden Schritt aufgeschrieben? Im Test zählt der Rechenweg.</p></div>`;
           if (btn) btn.classList.add("right");
-          box.querySelectorAll(".choice, .key, #check").forEach(b => { b.disabled = true; });
+          box.querySelectorAll(".choice, .key, .check").forEach(b => { b.disabled = true; });
           if (field) field.readOnly = true;
-          if (!p.right.includes(it.id)) p.right.push(it.id);
-          if (p.right.length >= NEED && !p.done) { p.done = true; stat(`schritt-fertig/${st.nr}`); }
+          if (!right.includes(it.id)) right.push(it.id);
+          if (o.onRight) o.onRight();
           save();
-          updateCount(st);
-          document.getElementById("next").classList.add("primary");
+          o.count();
+          $("next").classList.add("primary");
         } else if (r.status === "wrong") {
           fb.innerHTML = `<div class="fb wrong"><b>Noch nicht richtig.</b>${it.hint ? `<p class="tip">Tipp: ${math(it.hint)}</p>` : ""}</div>`;
           if (btn) btn.classList.add("wrong");
@@ -289,21 +344,21 @@
         field.focus();
         field.setSelectionRange(s + k.length, s + k.length);
       }));
-      const checkBtn = document.getElementById("check");
+      const checkBtn = $("check");
       if (checkBtn) checkBtn.addEventListener("click", () => judge(field.value));
       if (field) field.addEventListener("keydown", e => { if (e.key === "Enter") judge(field.value); });
-      document.getElementById("reveal").addEventListener("click", ev => {
-        const way = document.getElementById("way");
+      $("reveal").addEventListener("click", ev => {
+        const way = $("way");
         way.innerHTML = (it.steps || []).map(lineHTML).join("") + `<div class="answer-box">Antwort: ${math(it.answer)}</div>`;
         way.hidden = false;
         ev.currentTarget.hidden = true;
       });
-      document.getElementById("next").addEventListener("click", () => {
+      $("next").addEventListener("click", () => {
         let j = idx;
-        for (let k = 1; k <= items.length; k++) { j = (idx + k) % items.length; if (!p.right.includes(items[j].id)) break; }
+        for (let k = 1; k <= items.length; k++) { j = (idx + k) % items.length; if (!right.includes(items[j].id)) break; }
         idx = j;
         showItem();
-        document.getElementById("practice").scrollIntoView({ block: "start" });
+        $("practice").scrollIntoView({ block: "start" });
       });
     }
   }
